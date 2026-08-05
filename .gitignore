@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+*.db
+
+# Node
+node_modules/
+dist/
+.DS_Store
+*.local
+
+# Docker
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# HTML scratch files
+*.html
+# …but the Vite entry point must be tracked or the build has no input
+!frontend/index.html
+
+# Environment files
+.env.*
+!.env.example
+
+# Frontend build output
+frontend/dist/
+
+# Pytest cache
+.pytest_cache/
+
+backend-spec.md
+.claude/
+
+docs/
+
+# Git worktrees
+.worktrees/
