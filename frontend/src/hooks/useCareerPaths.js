@@ -1,6 +1,6 @@
 // frontend/src/hooks/useCareerPaths.js
 import { useState, useEffect, useCallback } from 'react'
-import { getUserCareers, addUserCareer, removeUserCareer } from '../services/api'
+import { getUserCareers, addUserCareer, removeUserCareer } from '../services/platform'
 
 export default function useCareerPaths() {
   const [careerIds, setCareerIds] = useState([])

@@ -49,6 +49,21 @@
   color: var(--text-main);
 }
 
+/* Intro copy above the profile form */
+.auth-intro {
+  width: 100%;
+  margin: 0 0 20px;
+  font-size: 12.5px;
+  line-height: 1.55;
+  color: var(--text-dim);
+  text-align: center;
+}
+
+.auth-optional {
+  color: var(--text-dim);
+  font-weight: 400;
+}
+
 /* Tabs */
 .auth-tabs {
   display: flex;

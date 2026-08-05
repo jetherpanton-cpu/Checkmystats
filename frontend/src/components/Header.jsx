@@ -1,5 +1,5 @@
 import React, { useState, useRef, useEffect } from 'react'
-import { supabase } from '../services/supabase'
+import useAuth from '../hooks/useAuth'
 
 export default function Header({ breadcrumb, onResetView, onClearPath, session }) {
   const [menuOpen, setMenuOpen] = useState(false)
@@ -16,13 +16,16 @@ export default function Header({ breadcrumb, onResetView, onClearPath, session }
     return () => document.removeEventListener('mousedown', handleClickOutside)
   }, [menuOpen])
 
+  const { signOut } = useAuth()
+
   function handleSignOut() {
     setMenuOpen(false)
-    if (supabase) supabase.auth.signOut().catch(() => {})
+    signOut()
   }
 
-  const email = session?.user?.email ?? ''
-  const initial = email ? email[0].toUpperCase() : ''
+  // `session` is the local profile: { id, name, email }
+  const label = session?.email || session?.name || ''
+  const initial = label ? label[0].toUpperCase() : ''
 
   return (
     <header style={{
@@ -44,19 +47,19 @@ export default function Header({ breadcrumb, onResetView, onClearPath, session }
         <button onClick={onResetView} style={hdrBtnStyle}>Reset view</button>
         <button onClick={onClearPath} style={hdrBtnStyle}>Clear path</button>
 
-        {session?.user && (
+        {session && (
           <div ref={menuRef} style={{ position: 'relative' }}>
             <button
               onClick={() => setMenuOpen(v => !v)}
               style={avatarStyle}
-              title={email}
+              title={label}
             >
               {initial}
             </button>
 
             {menuOpen && (
               <div style={dropdownStyle}>
-                <div style={emailRowStyle}>{email}</div>
+                <div style={emailRowStyle}>{label}</div>
                 <button onClick={handleSignOut} style={signOutStyle}>
                   Sign out
                 </button>

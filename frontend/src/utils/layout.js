@@ -13,16 +13,24 @@ const DS = {
 const R_T1=680,R_SP=960,R_BSC=1190,R_MSC=1400,R_PHDC=1590
 const LR = { bs:R_BSC, ms:R_MSC, phd:R_PHDC }
 
+// Tier 4 (careers) sits outside the credential rings, still bucketed by the
+// qualification a role typically needs.
+const R_CAR_BS=1880,R_CAR_MS=2080,R_CAR_PHD=2260
+const CAR_R = { bs:R_CAR_BS, ms:R_CAR_MS, phd:R_CAR_PHD }
+
 export const RINGS = [
   {r:160,l:'Elementary',la:-Math.PI/2-.12},
   {r:310,l:'Middle School',la:-Math.PI/2-.12},
   {r:440,l:'High School / GED',la:-Math.PI/2-.12},
   {r:1100,l:"Bachelor's",la:-Math.PI/2-.08},
   {r:1320,l:"Master's",la:-Math.PI/2-.08},
-  {r:1510,l:'PhD',la:-Math.PI/2-.08}
+  {r:1510,l:'PhD',la:-Math.PI/2-.08},
+  {r:1790,l:'Careers',la:-Math.PI/2-.06}
 ]
 
 export const CANVAS_CENTER = { CX, CY }
+/** Radius of the outermost placed node — what "reset view" has to fit. */
+export const OUTER_RADIUS = R_CAR_PHD + 40
 export { DS }
 
 const T0_IDS = ['f_counting','f_addition','f_subtraction','f_multiplication','f_division','f_fractions','f_negative','f_ratios','f_percentages','f_algebra1','f_geometry','f_logic','f_stats_basic','f_sci_method','f_comp_basics','f_spreadsheets','f_algebra2','f_trig','f_precalc','f_calculus1','f_calculus2','f_physics_mech','f_physics_em','f_physics_waves','f_chem_general','f_bio_basic','f_tech_writing']
@@ -78,7 +86,7 @@ export function computeNodePositions(nodes) {
     }
   })
 
-  // Tier 3 — career/cert outer rings (bucketed by degree_level)
+  // Tier 3 — credential hubs (bucketed by degree_level)
   const cg2 = {}
   nodes.filter(n => n.tier === 3).forEach(n => {
     const k = n.subject_category + '-' + (n.degree_level || 'bs')
@@ -96,6 +104,31 @@ export function computeNodePositions(nodes) {
       fP[n.id] = {
         x: CX + Math.cos(b + t * s.s * sm) * (r + (i % 2) * 20),
         y: CY + Math.sin(b + t * s.s * sm) * (r + (i % 2) * 20)
+      }
+    })
+  })
+
+  // Tier 4 — careers, grouped into their discipline's sector and spread across
+  // the ring for the degree level the role expects.
+  const cg3 = {}
+  nodes.filter(n => n.tier === 4).forEach(n => {
+    const k = n.subject_category + '-' + (n.degree_level || 'bs')
+    if (!cg3[k]) cg3[k] = []
+    cg3[k].push(n)
+  })
+  Object.entries(cg3).forEach(([k, ns]) => {
+    const i = k.lastIndexOf('-')
+    const c = k.slice(0, i), lv = k.slice(i + 1)
+    const r = CAR_R[lv] || R_CAR_BS
+    const s = DS[c] || { a: 0, s: .3 }
+    // Careers fan wider than their tier-1 sector so long role names don't collide.
+    const sm = c === 'CRED' ? .4 : 1.5
+    const b = s.a - s.s / 2 * sm
+    ns.forEach((n, j) => {
+      const t = ns.length === 1 ? .5 : j / (ns.length - 1)
+      fP[n.id] = {
+        x: CX + Math.cos(b + t * s.s * sm) * (r + (j % 2) * 26),
+        y: CY + Math.sin(b + t * s.s * sm) * (r + (j % 2) * 26)
       }
     })
   })

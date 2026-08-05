@@ -1,0 +1,4004 @@
+[
+  {
+    "id": "f_comp_basics",
+    "display_name": "Computer Basics",
+    "tier": 0,
+    "subject_category": "CS",
+    "hrs": 20,
+    "asmt_count": 6,
+    "edu_level": "middle",
+    "degree_level": null,
+    "summary": "Hardware, operating systems, file management, and basic software use. Entry point for computational engineering work.",
+    "mastery": "Use OS file system fluently. Understand CPU, RAM, and storage roles. Install and manage software.",
+    "prerequisite_ids": [],
+    "unlocks_ids": [
+      "f_spreadsheets",
+      "adv_prog_eng"
+    ]
+  },
+  {
+    "id": "f_spreadsheets",
+    "display_name": "Spreadsheet & Data Fundamentals",
+    "tier": 0,
+    "subject_category": "CS",
+    "hrs": 25,
+    "asmt_count": 8,
+    "edu_level": "middle",
+    "degree_level": null,
+    "summary": "Excel/Google Sheets for engineering calculations, charting, and basic data analysis. Used in every engineering discipline.",
+    "mastery": "Build engineering calculation sheets with functions, charts, and data tables. Use VLOOKUP and conditional formatting.",
+    "prerequisite_ids": [
+      "f_comp_basics"
+    ],
+    "unlocks_ids": []
+  },
+  {
+    "id": "f_tech_writing",
+    "display_name": "Technical Writing & Communication",
+    "tier": 0,
+    "subject_category": "ENG",
+    "hrs": 35,
+    "asmt_count": 10,
+    "edu_level": "hs",
+    "degree_level": null,
+    "summary": "Reports, specifications, lab documentation, and engineering drawings interpretation. Critical for professional engineering practice.",
+    "mastery": "Write a clear technical report. Interpret engineering drawings and specifications. Present data effectively.",
+    "prerequisite_ids": [],
+    "unlocks_ids": [
+      "adv_cad",
+      "ce_construction_mgmt",
+      "bme_reg_affairs",
+      "enve_solid_waste",
+      "enve_sustainability",
+      "ie_ergonomics",
+      "ie_work_study",
+      "ie_systems_eng",
+      "ie_project_mgmt",
+      "nuke_safety"
+    ]
+  },
+  {
+    "id": "f_addition",
+    "display_name": "Basic Addition",
+    "tier": 0,
+    "subject_category": "MATH",
+    "hrs": 15,
+    "asmt_count": 8,
+    "edu_level": "elem",
+    "degree_level": null,
+    "summary": "Single and multi-digit addition including carrying. Foundation for all arithmetic.",
+    "mastery": "Add multi-digit numbers with and without carrying. Complete 30 problems in 3 minutes.",
+    "prerequisite_ids": [
+      "f_counting"
+    ],
+    "unlocks_ids": [
+      "f_multiplication"
+    ]
+  },
+  {
+    "id": "f_algebra1",
+    "display_name": "Algebra I",
+    "tier": 0,
+    "subject_category": "MATH",
+    "hrs": 60,
+    "asmt_count": 20,
+    "edu_level": "middle",
+    "degree_level": null,
+    "summary": "Variables, linear equations and inequalities, systems of equations, and introduction to functions. The gateway to all engineering mathematics.",
+    "mastery": "Solve linear equations/inequalities. Graph lines. Solve 2\u00d72 systems by substitution and elimination.",
+    "prerequisite_ids": [
+      "f_negative",
+      "f_ratios",
+      "f_percentages"
+    ],
+    "unlocks_ids": [
+      "f_algebra2",
+      "f_geometry",
+      "f_stats_basic",
+      "f_logic",
+      "f_physics_mech",
+      "f_chem_general",
+      "adv_prog_eng"
+    ]
+  },
+  {
+    "id": "f_algebra2",
+    "display_name": "Algebra II",
+    "tier": 0,
+    "subject_category": "MATH",
+    "hrs": 70,
+    "asmt_count": 22,
+    "edu_level": "hs",
+    "degree_level": null,
+    "summary": "Quadratic, polynomial, exponential, and logarithmic functions. Complex numbers. Sequences and series.",
+    "mastery": "Factor polynomials. Solve quadratics. Work with exponential/log functions. Understand complex number arithmetic.",
+    "prerequisite_ids": [
+      "f_algebra1"
+    ],
+    "unlocks_ids": [
+      "f_trig",
+      "f_precalc",
+      "f_stats_basic",
+      "f_physics_em",
+      "adv_linear_alg",
+      "adv_discrete",
+      "ee_circuits"
+    ]
+  },
+  {
+    "id": "f_calculus1",
+    "display_name": "Calculus I \u2014 Differentiation",
+    "tier": 0,
+    "subject_category": "MATH",
+    "hrs": 90,
+    "asmt_count": 26,
+    "edu_level": "hs",
+    "degree_level": null,
+    "summary": "Limits, derivatives, differentiation rules, related rates, optimization, and curve sketching. The mathematical language of change \u2014 central to all engineering analysis.",
+    "mastery": "Differentiate all elementary functions using chain, product, and quotient rules. Solve optimization and related-rates problems.",
+    "prerequisite_ids": [
+      "f_precalc"
+    ],
+    "unlocks_ids": [
+      "f_calculus2",
+      "f_physics_mech",
+      "f_physics_em",
+      "adv_multivariable",
+      "adv_linear_alg",
+      "adv_optimization",
+      "me_statics",
+      "me_dynamics",
+      "me_thermo",
+      "ee_circuits",
+      "ce_surveying",
+      "che_mass_energy",
+      "mat_structure",
+      "rob_kinematics"
+    ]
+  },
+  {
+    "id": "f_calculus2",
+    "display_name": "Calculus II \u2014 Integration",
+    "tier": 0,
+    "subject_category": "MATH",
+    "hrs": 90,
+    "asmt_count": 26,
+    "edu_level": "hs",
+    "degree_level": null,
+    "summary": "Definite and indefinite integrals, integration techniques, improper integrals, sequences, and series. Used in energy calculations, signal processing, and structural mechanics.",
+    "mastery": "Evaluate integrals using substitution, parts, and partial fractions. Test series for convergence.",
+    "prerequisite_ids": [
+      "f_calculus1"
+    ],
+    "unlocks_ids": [
+      "adv_multivariable",
+      "adv_diff_eq",
+      "adv_complex_anal",
+      "ee_signals",
+      "aero_orbital",
+      "nuke_physics"
+    ]
+  },
+  {
+    "id": "f_counting",
+    "display_name": "Counting & Number Sense",
+    "tier": 0,
+    "subject_category": "MATH",
+    "hrs": 10,
+    "asmt_count": 5,
+    "edu_level": "elem",
+    "degree_level": null,
+    "summary": "Recognition of quantities, ordering, and basic number relationships. The absolute starting point for all quantitative reasoning.",
+    "mastery": "Count, compare, and order integers up to 1,000,000. Understand place value.",
+    "prerequisite_ids": [],
+    "unlocks_ids": [
+      "f_addition",
+      "f_subtraction"
+    ]
+  },
+  {
+    "id": "f_division",
+    "display_name": "Division",
+    "tier": 0,
+    "subject_category": "MATH",
+    "hrs": 20,
+    "asmt_count": 10,
+    "edu_level": "elem",
+    "degree_level": null,
+    "summary": "Long division, remainders, and the relationship between division and multiplication.",
+    "mastery": "Perform long division with remainder. Connect division to fractions.",
+    "prerequisite_ids": [
+      "f_multiplication"
+    ],
+    "unlocks_ids": [
+      "f_fractions"
+    ]
+  },
+  {
+    "id": "f_fractions",
+    "display_name": "Fractions & Decimals",
+    "tier": 0,
+    "subject_category": "MATH",
+    "hrs": 30,
+    "asmt_count": 15,
+    "edu_level": "elem",
+    "degree_level": null,
+    "summary": "Equivalent fractions, mixed numbers, operations on fractions, and conversion between fractions and decimals.",
+    "mastery": "Add, subtract, multiply and divide fractions and mixed numbers. Convert between fraction/decimal/percentage.",
+    "prerequisite_ids": [
+      "f_division"
+    ],
+    "unlocks_ids": [
+      "f_negative",
+      "f_ratios",
+      "f_percentages",
+      "f_chem_general"
+    ]
+  },
+  {
+    "id": "f_geometry",
+    "display_name": "Geometry \u2014 Foundations",
+    "tier": 0,
+    "subject_category": "MATH",
+    "hrs": 50,
+    "asmt_count": 18,
+    "edu_level": "middle",
+    "degree_level": null,
+    "summary": "Euclidean geometry, proofs, congruence, similarity, coordinate geometry, and area/volume formulas. Underpins structural analysis and CAD.",
+    "mastery": "Write geometric proofs. Calculate area and volume for all standard shapes. Apply Pythagorean theorem.",
+    "prerequisite_ids": [
+      "f_algebra1"
+    ],
+    "unlocks_ids": [
+      "f_trig",
+      "adv_cad",
+      "ce_surveying"
+    ]
+  },
+  {
+    "id": "f_logic",
+    "display_name": "Logic & Deductive Reasoning",
+    "tier": 0,
+    "subject_category": "MATH",
+    "hrs": 25,
+    "asmt_count": 8,
+    "edu_level": "middle",
+    "degree_level": null,
+    "summary": "Boolean logic, truth tables, proof structures, and systematic problem-solving. Underpins digital logic, algorithm design, and engineering methodology.",
+    "mastery": "Construct and evaluate truth tables. Write simple formal proofs. Identify logical fallacies.",
+    "prerequisite_ids": [
+      "f_algebra1"
+    ],
+    "unlocks_ids": [
+      "adv_discrete",
+      "ee_digital",
+      "ie_systems_eng"
+    ]
+  },
+  {
+    "id": "f_multiplication",
+    "display_name": "Multiplication",
+    "tier": 0,
+    "subject_category": "MATH",
+    "hrs": 25,
+    "asmt_count": 12,
+    "edu_level": "elem",
+    "degree_level": null,
+    "summary": "Times tables through 12, long multiplication, and understanding multiplication as repeated addition.",
+    "mastery": "Recite all times tables instantly. Multiply 4-digit by 3-digit numbers accurately.",
+    "prerequisite_ids": [
+      "f_addition",
+      "f_subtraction"
+    ],
+    "unlocks_ids": [
+      "f_division"
+    ]
+  },
+  {
+    "id": "f_negative",
+    "display_name": "Negative Numbers & Integers",
+    "tier": 0,
+    "subject_category": "MATH",
+    "hrs": 20,
+    "asmt_count": 10,
+    "edu_level": "middle",
+    "degree_level": null,
+    "summary": "Number line, absolute value, and arithmetic with negative numbers. Essential for understanding signed quantities in physics and engineering.",
+    "mastery": "Perform all four operations with negative integers. Evaluate absolute value expressions.",
+    "prerequisite_ids": [
+      "f_fractions"
+    ],
+    "unlocks_ids": [
+      "f_algebra1"
+    ]
+  },
+  {
+    "id": "f_percentages",
+    "display_name": "Percentages",
+    "tier": 0,
+    "subject_category": "MATH",
+    "hrs": 20,
+    "asmt_count": 10,
+    "edu_level": "middle",
+    "degree_level": null,
+    "summary": "Percentage calculations, percent change, and percentage of a quantity.",
+    "mastery": "Calculate percentage of a value, percent change, and reverse-percentage problems.",
+    "prerequisite_ids": [
+      "f_fractions"
+    ],
+    "unlocks_ids": [
+      "f_algebra1"
+    ]
+  },
+  {
+    "id": "f_precalc",
+    "display_name": "Precalculus",
+    "tier": 0,
+    "subject_category": "MATH",
+    "hrs": 80,
+    "asmt_count": 25,
+    "edu_level": "hs",
+    "degree_level": null,
+    "summary": "Functions, transformations, polar coordinates, parametric equations, vectors, and limits. Bridges algebra to calculus.",
+    "mastery": "Analyze and transform functions. Work with vectors in 2D. Evaluate limits graphically and numerically.",
+    "prerequisite_ids": [
+      "f_trig",
+      "f_algebra2"
+    ],
+    "unlocks_ids": [
+      "f_calculus1"
+    ]
+  },
+  {
+    "id": "f_ratios",
+    "display_name": "Ratios & Proportional Reasoning",
+    "tier": 0,
+    "subject_category": "MATH",
+    "hrs": 25,
+    "asmt_count": 12,
+    "edu_level": "middle",
+    "degree_level": null,
+    "summary": "Ratios, rates, unit conversion, and proportional relationships. Used constantly in dimensional analysis and engineering calculations.",
+    "mastery": "Solve proportion problems and unit conversions. Interpret ratios in context.",
+    "prerequisite_ids": [
+      "f_fractions"
+    ],
+    "unlocks_ids": [
+      "f_algebra1"
+    ]
+  },
+  {
+    "id": "f_stats_basic",
+    "display_name": "Introductory Statistics & Probability",
+    "tier": 0,
+    "subject_category": "MATH",
+    "hrs": 40,
+    "asmt_count": 15,
+    "edu_level": "middle",
+    "degree_level": null,
+    "summary": "Descriptive statistics, basic probability, distributions, and hypothesis testing. Needed for quality control, reliability engineering, and experimental design.",
+    "mastery": "Calculate mean, variance, standard deviation. Apply basic probability rules. Interpret normal distributions.",
+    "prerequisite_ids": [
+      "f_algebra1",
+      "f_algebra2"
+    ],
+    "unlocks_ids": [
+      "adv_stats_eng",
+      "ce_transport",
+      "enve_hydrology",
+      "ie_ergonomics",
+      "ie_work_study",
+      "ie_quality"
+    ]
+  },
+  {
+    "id": "f_subtraction",
+    "display_name": "Basic Subtraction",
+    "tier": 0,
+    "subject_category": "MATH",
+    "hrs": 15,
+    "asmt_count": 8,
+    "edu_level": "elem",
+    "degree_level": null,
+    "summary": "Single and multi-digit subtraction including borrowing.",
+    "mastery": "Subtract multi-digit numbers with and without borrowing accurately.",
+    "prerequisite_ids": [
+      "f_counting"
+    ],
+    "unlocks_ids": [
+      "f_multiplication"
+    ]
+  },
+  {
+    "id": "f_trig",
+    "display_name": "Trigonometry",
+    "tier": 0,
+    "subject_category": "MATH",
+    "hrs": 45,
+    "asmt_count": 16,
+    "edu_level": "hs",
+    "degree_level": null,
+    "summary": "Sine, cosine, tangent, unit circle, identities, inverse trig, and triangle solving. Essential for vectors, waves, and AC circuits.",
+    "mastery": "Evaluate all six trig functions. Prove identities. Solve triangles using law of sines/cosines.",
+    "prerequisite_ids": [
+      "f_algebra2",
+      "f_geometry"
+    ],
+    "unlocks_ids": [
+      "f_precalc"
+    ]
+  },
+  {
+    "id": "f_bio_basic",
+    "display_name": "Biology \u2014 Cell & Molecular Basics",
+    "tier": 0,
+    "subject_category": "SCI",
+    "hrs": 40,
+    "asmt_count": 12,
+    "edu_level": "hs",
+    "degree_level": null,
+    "summary": "Cell structure, metabolism, DNA replication, and basic genetics. Required for biomedical and environmental engineering.",
+    "mastery": "Describe cell cycle, ATP production, and DNA transcription/translation. Explain Mendelian inheritance.",
+    "prerequisite_ids": [
+      "f_chem_general"
+    ],
+    "unlocks_ids": [
+      "ce_env_eng",
+      "bme_physiology",
+      "bme_biomaterials",
+      "bme_tissue_eng",
+      "enve_water",
+      "mat_biomaterials"
+    ]
+  },
+  {
+    "id": "f_chem_general",
+    "display_name": "General Chemistry",
+    "tier": 0,
+    "subject_category": "SCI",
+    "hrs": 70,
+    "asmt_count": 20,
+    "edu_level": "hs",
+    "degree_level": null,
+    "summary": "Atomic structure, bonding, stoichiometry, thermochemistry, equilibrium, acids/bases, and electrochemistry. Essential for chemical, materials, and environmental engineering.",
+    "mastery": "Balance redox reactions. Solve equilibrium and stoichiometry problems. Interpret phase diagrams.",
+    "prerequisite_ids": [
+      "f_algebra1",
+      "f_fractions"
+    ],
+    "unlocks_ids": [
+      "f_bio_basic",
+      "me_thermo",
+      "ce_geotech",
+      "ce_env_eng",
+      "che_mass_energy",
+      "che_thermo",
+      "che_kinetics",
+      "che_polymer",
+      "bme_physiology",
+      "bme_biomaterials",
+      "enve_water",
+      "enve_air",
+      "enve_solid_waste",
+      "mat_structure",
+      "nuke_physics"
+    ]
+  },
+  {
+    "id": "f_physics_em",
+    "display_name": "Physics \u2014 Electricity & Magnetism",
+    "tier": 0,
+    "subject_category": "SCI",
+    "hrs": 60,
+    "asmt_count": 18,
+    "edu_level": "hs",
+    "degree_level": null,
+    "summary": "Electric fields, Coulomb's law, circuits, capacitance, magnetic fields, Faraday's law, and Maxwell's equations. Prerequisite for all electrical engineering.",
+    "mastery": "Apply Kirchhoff's laws to DC circuits. Calculate forces and fields. Understand electromagnetic induction.",
+    "prerequisite_ids": [
+      "f_algebra2",
+      "f_calculus1"
+    ],
+    "unlocks_ids": [
+      "f_physics_waves",
+      "ee_circuits",
+      "ee_electronics",
+      "ee_electromagnetics",
+      "ee_power"
+    ]
+  },
+  {
+    "id": "f_physics_mech",
+    "display_name": "Physics \u2014 Mechanics",
+    "tier": 0,
+    "subject_category": "SCI",
+    "hrs": 65,
+    "asmt_count": 20,
+    "edu_level": "hs",
+    "degree_level": null,
+    "summary": "Kinematics, Newton's laws, work/energy/power, momentum, rotation, and gravitation. The physical foundation for all mechanical and civil engineering.",
+    "mastery": "Apply Newton's laws to multi-body systems. Solve energy/momentum conservation problems. Analyze rotational dynamics.",
+    "prerequisite_ids": [
+      "f_algebra1",
+      "f_calculus1"
+    ],
+    "unlocks_ids": [
+      "f_physics_waves",
+      "f_sci_method",
+      "me_statics",
+      "me_thermo",
+      "me_fluid",
+      "ce_geotech",
+      "che_mass_energy",
+      "aero_aero",
+      "aero_orbital",
+      "bme_physiology",
+      "enve_air"
+    ]
+  },
+  {
+    "id": "f_physics_waves",
+    "display_name": "Physics \u2014 Waves, Optics & Modern",
+    "tier": 0,
+    "subject_category": "SCI",
+    "hrs": 50,
+    "asmt_count": 14,
+    "edu_level": "hs",
+    "degree_level": null,
+    "summary": "Wave motion, sound, optics, quantum basics, nuclear physics, and special relativity. Background for materials science, nuclear, and photonics engineering.",
+    "mastery": "Solve wave interference problems. Apply photoelectric effect. Understand atomic spectra and radioactive decay.",
+    "prerequisite_ids": [
+      "f_physics_mech",
+      "f_physics_em"
+    ],
+    "unlocks_ids": [
+      "bme_medical_imaging",
+      "mat_structure",
+      "mat_electronic",
+      "nuke_physics"
+    ]
+  },
+  {
+    "id": "f_sci_method",
+    "display_name": "Scientific Method & Lab Skills",
+    "tier": 0,
+    "subject_category": "SCI",
+    "hrs": 20,
+    "asmt_count": 8,
+    "edu_level": "middle",
+    "degree_level": null,
+    "summary": "Experimental design, measurement, error analysis, and lab documentation. Forms the basis of engineering experimentation.",
+    "mastery": "Design a controlled experiment. Perform error propagation calculations. Document results to publication standard.",
+    "prerequisite_ids": [
+      "f_physics_mech"
+    ],
+    "unlocks_ids": [
+      "mat_characterization"
+    ]
+  },
+  {
+    "id": "aero_aero",
+    "display_name": "Aerodynamics",
+    "tier": 1,
+    "subject_category": "AERO",
+    "hrs": 90,
+    "asmt_count": 24,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "Potential flow, boundary layers, lift and drag generation, airfoil theory, compressible flow, and supersonic aerodynamics.",
+    "mastery": "Apply thin airfoil theory. Calculate lift and drag coefficients. Analyze boundary-layer separation and transition.",
+    "prerequisite_ids": [
+      "me_fluid",
+      "adv_multivariable",
+      "f_physics_mech"
+    ],
+    "unlocks_ids": [
+      "aero_flight_mech",
+      "aero_propulsion",
+      "sp_aero_eng"
+    ]
+  },
+  {
+    "id": "aero_avionics",
+    "display_name": "Avionics & Navigation Systems",
+    "tier": 1,
+    "subject_category": "AERO",
+    "hrs": 75,
+    "asmt_count": 18,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "GPS/INS navigation, autopilot systems, flight management computers, and avionic bus architectures.",
+    "mastery": "Explain INS error propagation. Analyze GPS positioning accuracy. Describe MIL-STD-1553 bus operation.",
+    "prerequisite_ids": [
+      "ee_control",
+      "ee_microcontrollers",
+      "aero_flight_mech"
+    ],
+    "unlocks_ids": [
+      "sp_aero_eng"
+    ]
+  },
+  {
+    "id": "aero_flight_mech",
+    "display_name": "Flight Mechanics & Performance",
+    "tier": 1,
+    "subject_category": "AERO",
+    "hrs": 80,
+    "asmt_count": 20,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "Equations of motion, static and dynamic stability, range/endurance analysis, V-n diagrams, and aircraft performance.",
+    "mastery": "Calculate aircraft range and endurance. Analyze static longitudinal stability. Construct V-n diagrams.",
+    "prerequisite_ids": [
+      "aero_aero",
+      "me_dynamics",
+      "adv_diff_eq"
+    ],
+    "unlocks_ids": [
+      "aero_avionics",
+      "sp_aero_eng"
+    ]
+  },
+  {
+    "id": "aero_orbital",
+    "display_name": "Orbital Mechanics",
+    "tier": 1,
+    "subject_category": "AERO",
+    "hrs": 75,
+    "asmt_count": 18,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "Kepler's laws, orbital elements, Hohmann transfers, perturbations, and launch windows.",
+    "mastery": "Calculate orbital parameters from state vectors. Determine \u0394v for Hohmann transfers. Plan interplanetary trajectories.",
+    "prerequisite_ids": [
+      "f_physics_mech",
+      "adv_diff_eq",
+      "f_calculus2"
+    ],
+    "unlocks_ids": [
+      "sp_aero_eng"
+    ]
+  },
+  {
+    "id": "aero_propulsion",
+    "display_name": "Aerospace Propulsion",
+    "tier": 1,
+    "subject_category": "AERO",
+    "hrs": 85,
+    "asmt_count": 22,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "Jet engine thermodynamic cycles, rocket propulsion fundamentals, nozzle design, and turbomachinery.",
+    "mastery": "Analyze ideal turbojet and turbofan cycles. Calculate rocket specific impulse and thrust. Design converging-diverging nozzles.",
+    "prerequisite_ids": [
+      "me_thermo",
+      "me_fluid",
+      "aero_aero"
+    ],
+    "unlocks_ids": [
+      "sp_aero_eng"
+    ]
+  },
+  {
+    "id": "aero_structures",
+    "display_name": "Aerospace Structures",
+    "tier": 1,
+    "subject_category": "AERO",
+    "hrs": 85,
+    "asmt_count": 22,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "Thin-walled beams, buckling, fatigue in flight structures, composite laminates, and aeroelasticity basics.",
+    "mastery": "Analyze thin-walled open and closed sections. Apply buckling criteria. Perform laminate analysis using CLT.",
+    "prerequisite_ids": [
+      "me_mechanics_mats",
+      "adv_linear_alg",
+      "me_vibrations"
+    ],
+    "unlocks_ids": [
+      "sp_aero_eng"
+    ]
+  },
+  {
+    "id": "bme_bioinstrumentation",
+    "display_name": "Bioinstrumentation",
+    "tier": 1,
+    "subject_category": "BME",
+    "hrs": 75,
+    "asmt_count": 18,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "Transducers, biosignal acquisition, filtering, biopotentials (ECG/EEG/EMG), and medical device design.",
+    "mastery": "Design biopotential amplifier circuits. Filter EMG and ECG signals. Apply ADC specifications to biosignal acquisition.",
+    "prerequisite_ids": [
+      "ee_circuits",
+      "ee_signals",
+      "bme_physiology"
+    ],
+    "unlocks_ids": [
+      "sp_bio_eng"
+    ]
+  },
+  {
+    "id": "bme_biomaterials",
+    "display_name": "Biomaterials",
+    "tier": 1,
+    "subject_category": "BME",
+    "hrs": 75,
+    "asmt_count": 18,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "Biocompatibility, metals/ceramics/polymers in implants, surface modification, degradation, and regulatory pathway basics.",
+    "mastery": "Evaluate biocompatibility per ISO 10993. Compare material properties for implant applications. Describe sterilization effects.",
+    "prerequisite_ids": [
+      "f_chem_general",
+      "me_mechanics_mats",
+      "f_bio_basic"
+    ],
+    "unlocks_ids": [
+      "bme_tissue_eng",
+      "sp_bio_eng"
+    ]
+  },
+  {
+    "id": "bme_biomechanics",
+    "display_name": "Biomechanics",
+    "tier": 1,
+    "subject_category": "BME",
+    "hrs": 80,
+    "asmt_count": 20,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "Mechanics of biological tissues, gait analysis, joint mechanics, musculoskeletal modeling, and implant mechanics.",
+    "mastery": "Perform gait analysis. Calculate joint reaction forces. Characterize viscoelastic tissue behavior.",
+    "prerequisite_ids": [
+      "bme_physiology",
+      "me_statics",
+      "me_mechanics_mats"
+    ],
+    "unlocks_ids": [
+      "sp_bio_eng"
+    ]
+  },
+  {
+    "id": "bme_medical_imaging",
+    "display_name": "Medical Imaging",
+    "tier": 1,
+    "subject_category": "BME",
+    "hrs": 80,
+    "asmt_count": 20,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "X-ray, CT, MRI, ultrasound, nuclear medicine, and image reconstruction mathematics.",
+    "mastery": "Explain CT reconstruction using filtered back projection. Describe MRI pulse sequences. Analyze ultrasound beam characteristics.",
+    "prerequisite_ids": [
+      "ee_signals",
+      "adv_linear_alg",
+      "f_physics_waves"
+    ],
+    "unlocks_ids": [
+      "sp_bio_eng"
+    ]
+  },
+  {
+    "id": "bme_physiology",
+    "display_name": "Physiology for Engineers",
+    "tier": 1,
+    "subject_category": "BME",
+    "hrs": 80,
+    "asmt_count": 20,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "Cardiovascular, respiratory, musculoskeletal, and neural systems from a quantitative engineering perspective.",
+    "mastery": "Model cardiac output using fluid mechanics analogies. Analyze ECG waveforms. Describe muscle mechanics quantitatively.",
+    "prerequisite_ids": [
+      "f_bio_basic",
+      "f_chem_general",
+      "f_physics_mech"
+    ],
+    "unlocks_ids": [
+      "bme_biomechanics",
+      "bme_bioinstrumentation",
+      "sp_bio_eng"
+    ]
+  },
+  {
+    "id": "bme_reg_affairs",
+    "display_name": "Medical Device Regulation & FDA Pathway",
+    "tier": 1,
+    "subject_category": "BME",
+    "hrs": 55,
+    "asmt_count": 12,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "510(k) and PMA pathways, ISO 13485, risk management per ISO 14971, and clinical trials basics.",
+    "mastery": "Classify a medical device per FDA regulations. Prepare a risk management plan. Outline 510(k) submission requirements.",
+    "prerequisite_ids": [
+      "f_tech_writing",
+      "adv_stats_eng"
+    ],
+    "unlocks_ids": [
+      "sp_bio_eng"
+    ]
+  },
+  {
+    "id": "bme_tissue_eng",
+    "display_name": "Tissue Engineering & Regenerative Medicine",
+    "tier": 1,
+    "subject_category": "BME",
+    "hrs": 80,
+    "asmt_count": 18,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "Scaffolds, cell culture, bioreactors, growth factors, and organ-on-a-chip technologies.",
+    "mastery": "Design a scaffold for bone tissue engineering. Characterize cell viability and proliferation. Describe mass transport in bioreactors.",
+    "prerequisite_ids": [
+      "f_bio_basic",
+      "bme_biomaterials"
+    ],
+    "unlocks_ids": []
+  },
+  {
+    "id": "ce_concrete",
+    "display_name": "Reinforced Concrete Design",
+    "tier": 1,
+    "subject_category": "CE",
+    "hrs": 80,
+    "asmt_count": 20,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "ACI code, beam/slab/column/footing design, ductility, and serviceability.",
+    "mastery": "Design RC beams, columns, and one-way slabs to ACI 318. Check deflection and crack width serviceability limits.",
+    "prerequisite_ids": [
+      "ce_structural",
+      "me_mechanics_mats"
+    ],
+    "unlocks_ids": [
+      "sp_civil_eng",
+      "sp_structural_eng"
+    ]
+  },
+  {
+    "id": "ce_construction_mgmt",
+    "display_name": "Construction Management",
+    "tier": 1,
+    "subject_category": "CE",
+    "hrs": 65,
+    "asmt_count": 16,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "Project scheduling (CPM/PERT), cost estimation, contracts, site safety, and project delivery methods.",
+    "mastery": "Build a CPM schedule and identify critical path. Prepare quantity takeoffs. Understand construction contract types.",
+    "prerequisite_ids": [
+      "f_tech_writing",
+      "adv_stats_eng"
+    ],
+    "unlocks_ids": []
+  },
+  {
+    "id": "ce_env_eng",
+    "display_name": "Environmental Engineering",
+    "tier": 1,
+    "subject_category": "CE",
+    "hrs": 75,
+    "asmt_count": 18,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "Water treatment, wastewater treatment, air quality, solid waste management, and environmental impact assessment.",
+    "mastery": "Design a primary/secondary wastewater treatment train. Calculate pollutant dispersion. Perform EIA for a linear project.",
+    "prerequisite_ids": [
+      "f_chem_general",
+      "me_fluid",
+      "f_bio_basic"
+    ],
+    "unlocks_ids": []
+  },
+  {
+    "id": "ce_geotech",
+    "display_name": "Geotechnical Engineering",
+    "tier": 1,
+    "subject_category": "CE",
+    "hrs": 80,
+    "asmt_count": 20,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "Soil classification, compaction, permeability, consolidation, shear strength, bearing capacity, and slope stability.",
+    "mastery": "Classify soils. Calculate consolidation settlement. Determine bearing capacity for spread footings. Analyze slope stability.",
+    "prerequisite_ids": [
+      "f_physics_mech",
+      "f_chem_general",
+      "adv_stats_eng"
+    ],
+    "unlocks_ids": [
+      "sp_civil_eng"
+    ]
+  },
+  {
+    "id": "ce_hydraulics",
+    "display_name": "Hydraulics & Hydrology",
+    "tier": 1,
+    "subject_category": "CE",
+    "hrs": 80,
+    "asmt_count": 20,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "Open-channel flow, pipe networks, stormwater management, watershed analysis, flood routing, and groundwater.",
+    "mastery": "Analyze open-channel flow using Manning's equation. Design stormwater detention. Perform flood-frequency analysis.",
+    "prerequisite_ids": [
+      "me_fluid",
+      "adv_stats_eng"
+    ],
+    "unlocks_ids": [
+      "sp_civil_eng"
+    ]
+  },
+  {
+    "id": "ce_steel",
+    "display_name": "Steel Design",
+    "tier": 1,
+    "subject_category": "CE",
+    "hrs": 75,
+    "asmt_count": 18,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "AISC LRFD/ASD for beams, columns, connections, and frames.",
+    "mastery": "Design W-section beams and columns. Size bolted and welded connections. Analyze braced and moment frames.",
+    "prerequisite_ids": [
+      "ce_structural",
+      "me_mechanics_mats"
+    ],
+    "unlocks_ids": [
+      "sp_structural_eng"
+    ]
+  },
+  {
+    "id": "ce_structural",
+    "display_name": "Structural Analysis",
+    "tier": 1,
+    "subject_category": "CE",
+    "hrs": 85,
+    "asmt_count": 22,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "Determinate and indeterminate structures, influence lines, virtual work, slope-deflection, moment distribution, and matrix methods.",
+    "mastery": "Analyze multi-span beams and frames. Draw influence lines. Apply slope-deflection method to portal frames.",
+    "prerequisite_ids": [
+      "me_statics",
+      "me_mechanics_mats",
+      "adv_linear_alg"
+    ],
+    "unlocks_ids": [
+      "ce_concrete",
+      "ce_steel",
+      "sp_civil_eng",
+      "sp_structural_eng"
+    ]
+  },
+  {
+    "id": "ce_surveying",
+    "display_name": "Surveying & Geomatics",
+    "tier": 1,
+    "subject_category": "CE",
+    "hrs": 55,
+    "asmt_count": 14,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "Leveling, traversing, GPS, total station, photogrammetry, and GIS fundamentals.",
+    "mastery": "Perform differential leveling. Calculate traverse closure errors. Import GPS data into GIS software.",
+    "prerequisite_ids": [
+      "f_calculus1",
+      "f_geometry"
+    ],
+    "unlocks_ids": [
+      "ce_transport"
+    ]
+  },
+  {
+    "id": "ce_transport",
+    "display_name": "Transportation Engineering",
+    "tier": 1,
+    "subject_category": "CE",
+    "hrs": 70,
+    "asmt_count": 18,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "Highway design, traffic flow, pavement design, intersection analysis, and transit planning.",
+    "mastery": "Design horizontal/vertical highway alignments. Perform intersection level-of-service analysis. Design flexible pavement.",
+    "prerequisite_ids": [
+      "f_stats_basic",
+      "ce_surveying"
+    ],
+    "unlocks_ids": [
+      "sp_civil_eng"
+    ]
+  },
+  {
+    "id": "che_kinetics",
+    "display_name": "Chemical Reaction Engineering",
+    "tier": 1,
+    "subject_category": "CHE",
+    "hrs": 90,
+    "asmt_count": 22,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "Reaction kinetics, reactor design (CSTR, PFR, PBR), residence time distribution, and catalysis.",
+    "mastery": "Design CSTR and PFR for given conversions. Determine rate laws from experimental data. Analyze residence time distributions.",
+    "prerequisite_ids": [
+      "f_chem_general",
+      "che_thermo",
+      "adv_diff_eq"
+    ],
+    "unlocks_ids": [
+      "che_process_design",
+      "sp_chem_eng"
+    ]
+  },
+  {
+    "id": "che_mass_energy",
+    "display_name": "Material & Energy Balances",
+    "tier": 1,
+    "subject_category": "CHE",
+    "hrs": 80,
+    "asmt_count": 22,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "Stoichiometry, mass and energy balances for reactive and non-reactive systems, recycle, and purge streams.",
+    "mastery": "Perform complete mass and energy balances for multi-unit processes with recycle. Solve degree-of-freedom analyses.",
+    "prerequisite_ids": [
+      "f_chem_general",
+      "f_calculus1",
+      "f_physics_mech"
+    ],
+    "unlocks_ids": [
+      "che_thermo",
+      "che_separations",
+      "sp_chem_eng"
+    ]
+  },
+  {
+    "id": "che_polymer",
+    "display_name": "Polymer Science & Engineering",
+    "tier": 1,
+    "subject_category": "CHE",
+    "hrs": 75,
+    "asmt_count": 18,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "Polymer synthesis, structure-property relationships, rheology, and polymer processing.",
+    "mastery": "Describe addition and condensation polymerization mechanisms. Calculate molecular weight distributions. Analyze polymer rheology.",
+    "prerequisite_ids": [
+      "f_chem_general",
+      "che_thermo"
+    ],
+    "unlocks_ids": []
+  },
+  {
+    "id": "che_process_control",
+    "display_name": "Process Control",
+    "tier": 1,
+    "subject_category": "CHE",
+    "hrs": 80,
+    "asmt_count": 20,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "Feedback and feedforward control, PID tuning, cascade control, and process dynamics.",
+    "mastery": "Tune PID controllers using IMC and Ziegler-Nichols methods. Analyze loop stability. Design feedforward compensation.",
+    "prerequisite_ids": [
+      "adv_diff_eq",
+      "ee_control",
+      "che_process_design"
+    ],
+    "unlocks_ids": []
+  },
+  {
+    "id": "che_process_design",
+    "display_name": "Process Design & Economics",
+    "tier": 1,
+    "subject_category": "CHE",
+    "hrs": 85,
+    "asmt_count": 20,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "Process flowsheet development, equipment sizing, economic analysis, and HAZOP studies.",
+    "mastery": "Develop a complete PFD and P&ID. Perform capital cost estimation. Conduct HAZOP on a process section.",
+    "prerequisite_ids": [
+      "che_kinetics",
+      "che_separations",
+      "adv_stats_eng"
+    ],
+    "unlocks_ids": [
+      "che_process_control",
+      "sp_chem_eng",
+      "sp_petroleum_eng"
+    ]
+  },
+  {
+    "id": "che_separations",
+    "display_name": "Separation Processes",
+    "tier": 1,
+    "subject_category": "CHE",
+    "hrs": 85,
+    "asmt_count": 22,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "Distillation, absorption, extraction, adsorption, and membrane processes.",
+    "mastery": "Design distillation columns using McCabe-Thiele method. Select and size extraction equipment. Analyze membrane performance.",
+    "prerequisite_ids": [
+      "che_thermo",
+      "che_mass_energy"
+    ],
+    "unlocks_ids": [
+      "che_process_design",
+      "sp_chem_eng"
+    ]
+  },
+  {
+    "id": "che_thermo",
+    "display_name": "Chemical Engineering Thermodynamics",
+    "tier": 1,
+    "subject_category": "CHE",
+    "hrs": 90,
+    "asmt_count": 24,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "Phase equilibrium, equations of state, VLE, chemical equilibrium, activity coefficients, and energy analysis of chemical processes.",
+    "mastery": "Calculate VLE using Raoult's law and EOS models. Determine chemical equilibrium compositions. Compute reaction enthalpy.",
+    "prerequisite_ids": [
+      "che_mass_energy",
+      "me_thermo",
+      "f_chem_general"
+    ],
+    "unlocks_ids": [
+      "che_transport",
+      "che_kinetics",
+      "che_separations",
+      "che_polymer",
+      "sp_chem_eng",
+      "sp_petroleum_eng"
+    ]
+  },
+  {
+    "id": "che_transport",
+    "display_name": "Transport Phenomena",
+    "tier": 1,
+    "subject_category": "CHE",
+    "hrs": 95,
+    "asmt_count": 24,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "Unified treatment of momentum, heat, and mass transfer \u2014 the theoretical backbone of chemical engineering design.",
+    "mastery": "Derive transport equations from first principles. Solve coupled heat and mass transfer problems. Apply analogies between transport modes.",
+    "prerequisite_ids": [
+      "che_thermo",
+      "me_fluid",
+      "adv_diff_eq",
+      "me_heat_transfer"
+    ],
+    "unlocks_ids": [
+      "sp_chem_eng"
+    ]
+  },
+  {
+    "id": "adv_cpp",
+    "display_name": "C / C++ for Engineering",
+    "tier": 1,
+    "subject_category": "CS",
+    "hrs": 90,
+    "asmt_count": 22,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "Low-level programming for embedded systems, real-time software, and performance-critical engineering applications.",
+    "mastery": "Manage memory manually. Implement data structures. Write interrupt service routines. Profile performance.",
+    "prerequisite_ids": [
+      "adv_prog_eng"
+    ],
+    "unlocks_ids": [
+      "ee_microcontrollers",
+      "sp_comp_eng"
+    ]
+  },
+  {
+    "id": "adv_matlab",
+    "display_name": "MATLAB & Simulink",
+    "tier": 1,
+    "subject_category": "CS",
+    "hrs": 60,
+    "asmt_count": 14,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "MATLAB for matrix computation, signal processing, and control systems. Simulink for block-diagram simulation of dynamic systems.",
+    "mastery": "Implement control systems in Simulink. Use MATLAB for ODE solving, FFT, and data analysis.",
+    "prerequisite_ids": [
+      "adv_prog_eng"
+    ],
+    "unlocks_ids": []
+  },
+  {
+    "id": "adv_prog_eng",
+    "display_name": "Programming for Engineers",
+    "tier": 1,
+    "subject_category": "CS",
+    "hrs": 70,
+    "asmt_count": 18,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "Python and/or MATLAB for numerical computation, data processing, and simulation. Engineers use code to automate calculations and visualize results.",
+    "mastery": "Write Python/MATLAB scripts for numerical integration, data plotting, and solving systems of equations.",
+    "prerequisite_ids": [
+      "f_comp_basics",
+      "f_algebra1"
+    ],
+    "unlocks_ids": [
+      "adv_matlab",
+      "adv_cpp",
+      "rob_perception",
+      "rob_ros"
+    ]
+  },
+  {
+    "id": "ee_circuits",
+    "display_name": "Circuit Analysis",
+    "tier": 1,
+    "subject_category": "EE",
+    "hrs": 80,
+    "asmt_count": 22,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "Kirchhoff's laws, nodal/mesh analysis, superposition, Th\u00e9venin/Norton, capacitors, inductors, transient response, and AC analysis.",
+    "mastery": "Solve DC and AC circuits using KVL/KCL. Apply Th\u00e9venin theorem. Analyze RC/RL/RLC transient and frequency responses.",
+    "prerequisite_ids": [
+      "f_physics_em",
+      "f_calculus1",
+      "f_algebra2"
+    ],
+    "unlocks_ids": [
+      "ee_electronics",
+      "ee_digital",
+      "ee_signals",
+      "ee_power",
+      "bme_bioinstrumentation",
+      "sp_elec_eng"
+    ]
+  },
+  {
+    "id": "ee_control",
+    "display_name": "Control Systems",
+    "tier": 1,
+    "subject_category": "EE",
+    "hrs": 90,
+    "asmt_count": 24,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "Open/closed-loop systems, transfer functions, root locus, Bode analysis, PID design, state-space representation, and stability.",
+    "mastery": "Design PID controllers. Assess stability via Routh-Hurwitz, root locus, and Nyquist. Design state-feedback controllers.",
+    "prerequisite_ids": [
+      "ee_signals",
+      "adv_diff_eq",
+      "adv_linear_alg"
+    ],
+    "unlocks_ids": [
+      "che_process_control",
+      "aero_avionics",
+      "rob_dynamics_ctrl",
+      "adv_systems_model",
+      "sp_elec_eng"
+    ]
+  },
+  {
+    "id": "ee_digital",
+    "display_name": "Digital Electronics & Logic Design",
+    "tier": 1,
+    "subject_category": "EE",
+    "hrs": 80,
+    "asmt_count": 22,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "Boolean algebra, combinational/sequential logic, state machines, HDL (VHDL/Verilog), and FPGA/ASIC basics.",
+    "mastery": "Design and minimize combinational circuits. Implement FSMs. Write basic VHDL/Verilog. Program an FPGA.",
+    "prerequisite_ids": [
+      "ee_circuits",
+      "f_logic",
+      "adv_discrete"
+    ],
+    "unlocks_ids": [
+      "ee_microcontrollers",
+      "ee_vlsi",
+      "sp_comp_eng"
+    ]
+  },
+  {
+    "id": "ee_electromagnetics",
+    "display_name": "Electromagnetic Fields",
+    "tier": 1,
+    "subject_category": "EE",
+    "hrs": 90,
+    "asmt_count": 24,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "Maxwell's equations, static and dynamic fields, transmission lines, waveguides, and antenna principles.",
+    "mastery": "Apply Maxwell's equations to boundary-value problems. Solve transmission-line problems. Compute radiation patterns.",
+    "prerequisite_ids": [
+      "f_physics_em",
+      "adv_multivariable",
+      "adv_diff_eq"
+    ],
+    "unlocks_ids": [
+      "ee_telecom",
+      "sp_elec_eng"
+    ]
+  },
+  {
+    "id": "ee_electronics",
+    "display_name": "Electronics \u2014 Analog",
+    "tier": 1,
+    "subject_category": "EE",
+    "hrs": 85,
+    "asmt_count": 22,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "Diodes, BJTs, MOSFETs, op-amps, amplifier design, feedback, and frequency response. Foundation for sensor interfaces and power electronics.",
+    "mastery": "Design BJT and MOSFET amplifiers. Analyze op-amp circuits. Determine gain, bandwidth, and stability.",
+    "prerequisite_ids": [
+      "ee_circuits",
+      "f_physics_em"
+    ],
+    "unlocks_ids": [
+      "ee_microcontrollers",
+      "rob_actuators",
+      "sp_elec_eng"
+    ]
+  },
+  {
+    "id": "ee_microcontrollers",
+    "display_name": "Microcontrollers & Embedded Systems",
+    "tier": 1,
+    "subject_category": "EE",
+    "hrs": 85,
+    "asmt_count": 20,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "Microcontroller architecture, GPIO, timers, ADC/DAC, UART/SPI/I2C, interrupt handling, and real-time operating systems.",
+    "mastery": "Program microcontroller peripherals in C. Interface sensors and actuators. Implement basic RTOS tasks.",
+    "prerequisite_ids": [
+      "ee_electronics",
+      "ee_digital",
+      "adv_cpp"
+    ],
+    "unlocks_ids": [
+      "aero_avionics",
+      "rob_actuators",
+      "sp_comp_eng"
+    ]
+  },
+  {
+    "id": "ee_power",
+    "display_name": "Power Systems & Energy",
+    "tier": 1,
+    "subject_category": "EE",
+    "hrs": 80,
+    "asmt_count": 20,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "AC power, transformers, three-phase systems, generators, motors, power flow, and grid operation.",
+    "mastery": "Solve three-phase power flow problems. Analyze transformer performance. Select motors for load requirements.",
+    "prerequisite_ids": [
+      "ee_circuits",
+      "f_physics_em"
+    ],
+    "unlocks_ids": [
+      "sp_elec_eng"
+    ]
+  },
+  {
+    "id": "ee_signals",
+    "display_name": "Signals & Systems",
+    "tier": 1,
+    "subject_category": "EE",
+    "hrs": 85,
+    "asmt_count": 22,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "Linear time-invariant systems, convolution, Fourier/Laplace/Z transforms, frequency response, filtering, and sampling.",
+    "mastery": "Compute Fourier transforms analytically and via FFT. Design FIR/IIR filters. Analyze system frequency response using Bode plots.",
+    "prerequisite_ids": [
+      "ee_circuits",
+      "f_calculus2",
+      "adv_complex_anal"
+    ],
+    "unlocks_ids": [
+      "ee_control",
+      "ee_telecom",
+      "bme_bioinstrumentation",
+      "bme_medical_imaging",
+      "rob_perception",
+      "sp_elec_eng"
+    ]
+  },
+  {
+    "id": "ee_telecom",
+    "display_name": "Telecommunications & Wireless",
+    "tier": 1,
+    "subject_category": "EE",
+    "hrs": 80,
+    "asmt_count": 18,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "Modulation, coding, channel capacity, wireless channels, 5G/LTE fundamentals, and communication system design.",
+    "mastery": "Compute channel capacity and link budget. Implement AM/FM/QAM modulation. Analyze BER for AWGN channels.",
+    "prerequisite_ids": [
+      "ee_signals",
+      "ee_electromagnetics"
+    ],
+    "unlocks_ids": []
+  },
+  {
+    "id": "ee_vlsi",
+    "display_name": "VLSI Design",
+    "tier": 1,
+    "subject_category": "EE",
+    "hrs": 90,
+    "asmt_count": 22,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "CMOS circuit design, logic synthesis, place-and-route, timing analysis, and chip design flow.",
+    "mastery": "Design CMOS logic gates at transistor level. Perform static timing analysis. Complete a digital design through place-and-route.",
+    "prerequisite_ids": [
+      "ee_digital",
+      "adv_linear_alg"
+    ],
+    "unlocks_ids": [
+      "sp_comp_eng"
+    ]
+  },
+  {
+    "id": "adv_cad",
+    "display_name": "CAD \u2014 2D & 3D Design",
+    "tier": 1,
+    "subject_category": "ENG",
+    "hrs": 60,
+    "asmt_count": 14,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "AutoCAD for 2D drafting and SolidWorks/Fusion 360 for 3D parametric modeling. All engineering disciplines use CAD to communicate designs.",
+    "mastery": "Produce fully dimensioned 2D drawings. Build parametric 3D assemblies. Generate engineering drawings from models.",
+    "prerequisite_ids": [
+      "f_tech_writing",
+      "f_geometry"
+    ],
+    "unlocks_ids": [
+      "me_manufacturing",
+      "ie_facilities"
+    ]
+  },
+  {
+    "id": "adv_cfd",
+    "display_name": "Computational Fluid Dynamics",
+    "tier": 1,
+    "subject_category": "ENG",
+    "hrs": 85,
+    "asmt_count": 20,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "Navier-Stokes discretization, turbulence modeling (k-\u03b5, k-\u03c9, LES), meshing strategies, and OpenFOAM/ANSYS Fluent.",
+    "mastery": "Set up and run a RANS simulation. Select appropriate turbulence model. Post-process velocity/pressure fields.",
+    "prerequisite_ids": [
+      "adv_numerical",
+      "adv_multivariable",
+      "me_fluid"
+    ],
+    "unlocks_ids": [
+      "sp_mech_eng",
+      "sp_chem_eng",
+      "sp_aero_eng",
+      "sp_env_eng"
+    ]
+  },
+  {
+    "id": "adv_fea",
+    "display_name": "Finite Element Analysis",
+    "tier": 1,
+    "subject_category": "ENG",
+    "hrs": 85,
+    "asmt_count": 20,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "FEA theory (weak form, shape functions, meshing), structural/thermal/CFD analysis using ANSYS or Abaqus.",
+    "mastery": "Build and mesh a 3D structural model. Set boundary conditions and loads. Interpret stress, deformation, and convergence results.",
+    "prerequisite_ids": [
+      "adv_numerical",
+      "adv_linear_alg",
+      "me_mechanics_mats"
+    ],
+    "unlocks_ids": [
+      "sp_mech_eng",
+      "sp_civil_eng",
+      "sp_structural_eng",
+      "sp_aero_eng",
+      "sp_bio_eng",
+      "sp_materials_sci"
+    ]
+  },
+  {
+    "id": "adv_systems_model",
+    "display_name": "System Modeling & Simulation",
+    "tier": 1,
+    "subject_category": "ENG",
+    "hrs": 70,
+    "asmt_count": 16,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "Bond graphs, block diagrams, state-space modeling, and multi-domain simulation (mechanical, electrical, hydraulic).",
+    "mastery": "Build state-space model from physical equations. Simulate in Simulink. Linearize nonlinear models.",
+    "prerequisite_ids": [
+      "adv_diff_eq",
+      "adv_linear_alg",
+      "ee_control"
+    ],
+    "unlocks_ids": [
+      "sp_mech_eng",
+      "sp_elec_eng",
+      "sp_aero_eng",
+      "sp_robotics_eng"
+    ]
+  },
+  {
+    "id": "enve_air",
+    "display_name": "Air Quality Engineering",
+    "tier": 1,
+    "subject_category": "ENVE",
+    "hrs": 75,
+    "asmt_count": 18,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "Air pollutants, atmospheric dispersion modeling, control technologies, and emission inventories.",
+    "mastery": "Apply Gaussian dispersion model. Select and design air pollution control equipment. Prepare emission inventory reports.",
+    "prerequisite_ids": [
+      "f_chem_general",
+      "adv_stats_eng",
+      "f_physics_mech"
+    ],
+    "unlocks_ids": [
+      "sp_env_eng"
+    ]
+  },
+  {
+    "id": "enve_hydrology",
+    "display_name": "Hydrology & Groundwater",
+    "tier": 1,
+    "subject_category": "ENVE",
+    "hrs": 75,
+    "asmt_count": 18,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "Surface hydrology, groundwater flow, contaminant transport, aquifer characterization, and watershed management.",
+    "mastery": "Apply Darcy's law to groundwater flow. Perform rational method flood calculation. Model contaminant transport in aquifers.",
+    "prerequisite_ids": [
+      "me_fluid",
+      "f_stats_basic",
+      "adv_diff_eq"
+    ],
+    "unlocks_ids": [
+      "sp_env_eng"
+    ]
+  },
+  {
+    "id": "enve_solid_waste",
+    "display_name": "Solid & Hazardous Waste Management",
+    "tier": 1,
+    "subject_category": "ENVE",
+    "hrs": 65,
+    "asmt_count": 16,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "Waste characterization, landfill design, remediation, RCRA/CERCLA regulations, and waste minimization strategies.",
+    "mastery": "Design a sanitary landfill. Develop a remediation plan for a contaminated site. Apply RCRA classification to waste streams.",
+    "prerequisite_ids": [
+      "f_chem_general",
+      "f_tech_writing"
+    ],
+    "unlocks_ids": [
+      "sp_env_eng"
+    ]
+  },
+  {
+    "id": "enve_sustainability",
+    "display_name": "Sustainability & Life Cycle Assessment",
+    "tier": 1,
+    "subject_category": "ENVE",
+    "hrs": 65,
+    "asmt_count": 14,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "LCA methodology, carbon footprinting, circular economy, renewable energy systems, and environmental impact metrics.",
+    "mastery": "Perform an ISO 14040-compliant LCA. Calculate Scope 1/2/3 emissions. Design a circular material flow system.",
+    "prerequisite_ids": [
+      "adv_stats_eng",
+      "f_tech_writing"
+    ],
+    "unlocks_ids": [
+      "sp_env_eng"
+    ]
+  },
+  {
+    "id": "enve_water",
+    "display_name": "Water & Wastewater Treatment",
+    "tier": 1,
+    "subject_category": "ENVE",
+    "hrs": 80,
+    "asmt_count": 20,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "Physical, chemical, and biological treatment processes, unit operation design, effluent standards, and water reuse.",
+    "mastery": "Design clarifiers and biological treatment systems. Calculate disinfection byproduct formation. Meet effluent quality standards.",
+    "prerequisite_ids": [
+      "f_chem_general",
+      "me_fluid",
+      "f_bio_basic"
+    ],
+    "unlocks_ids": [
+      "sp_env_eng"
+    ]
+  },
+  {
+    "id": "ie_ergonomics",
+    "display_name": "Ergonomics & Human Factors",
+    "tier": 1,
+    "subject_category": "IE",
+    "hrs": 60,
+    "asmt_count": 14,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "Anthropometry, workstation design, cognitive load, human error, and usability engineering.",
+    "mastery": "Evaluate workstation ergonomics using RULA/REBA. Conduct task analysis. Apply human error probability estimation.",
+    "prerequisite_ids": [
+      "f_stats_basic",
+      "f_tech_writing"
+    ],
+    "unlocks_ids": [
+      "sp_industrial_eng"
+    ]
+  },
+  {
+    "id": "ie_facilities",
+    "display_name": "Facilities Planning & Layout",
+    "tier": 1,
+    "subject_category": "IE",
+    "hrs": 60,
+    "asmt_count": 14,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "Plant layout methodologies, material handling equipment selection, and lean facility design.",
+    "mastery": "Develop a systematic layout using SLP methodology. Select and justify material handling equipment. Apply value stream mapping.",
+    "prerequisite_ids": [
+      "adv_cad",
+      "ie_work_study"
+    ],
+    "unlocks_ids": []
+  },
+  {
+    "id": "ie_operations",
+    "display_name": "Operations Research",
+    "tier": 1,
+    "subject_category": "IE",
+    "hrs": 85,
+    "asmt_count": 22,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "Linear programming, integer programming, dynamic programming, queuing theory, simulation, and decision analysis.",
+    "mastery": "Formulate and solve LP/IP models. Analyze queuing systems. Build and run discrete-event simulations.",
+    "prerequisite_ids": [
+      "adv_optimization",
+      "adv_stats_eng",
+      "adv_discrete"
+    ],
+    "unlocks_ids": [
+      "sp_industrial_eng"
+    ]
+  },
+  {
+    "id": "ie_project_mgmt",
+    "display_name": "Project Management",
+    "tier": 1,
+    "subject_category": "IE",
+    "hrs": 60,
+    "asmt_count": 14,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "CPM/PERT scheduling, cost/schedule performance, risk management, Agile/waterfall methods, and PMI framework.",
+    "mastery": "Build a WBS and CPM network. Calculate EVM metrics (CPI/SPI). Prepare a project risk register.",
+    "prerequisite_ids": [
+      "ie_systems_eng",
+      "f_tech_writing"
+    ],
+    "unlocks_ids": [
+      "sp_industrial_eng"
+    ]
+  },
+  {
+    "id": "ie_quality",
+    "display_name": "Quality Engineering",
+    "tier": 1,
+    "subject_category": "IE",
+    "hrs": 70,
+    "asmt_count": 18,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "SPC, measurement systems analysis, Six Sigma (DMAIC), DOE, reliability engineering, and quality management systems.",
+    "mastery": "Conduct MSA studies. Build control charts. Execute a DMAIC project. Perform Weibull reliability analysis.",
+    "prerequisite_ids": [
+      "adv_stats_eng",
+      "f_stats_basic"
+    ],
+    "unlocks_ids": [
+      "sp_mfg_eng",
+      "sp_industrial_eng"
+    ]
+  },
+  {
+    "id": "ie_supply_chain",
+    "display_name": "Supply Chain & Logistics",
+    "tier": 1,
+    "subject_category": "IE",
+    "hrs": 70,
+    "asmt_count": 18,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "Inventory models, facility location, network optimization, demand forecasting, and lean/JIT manufacturing.",
+    "mastery": "Apply EOQ and safety stock models. Solve facility location LP. Forecast demand using exponential smoothing.",
+    "prerequisite_ids": [
+      "adv_optimization",
+      "adv_stats_eng"
+    ],
+    "unlocks_ids": [
+      "sp_industrial_eng"
+    ]
+  },
+  {
+    "id": "ie_systems_eng",
+    "display_name": "Systems Engineering",
+    "tier": 1,
+    "subject_category": "IE",
+    "hrs": 75,
+    "asmt_count": 18,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "Requirements engineering, architecture modeling (SysML), FMEA, integration and test, and MBSE.",
+    "mastery": "Develop a system requirements specification. Create SysML block and activity diagrams. Conduct FMEA with RPN scoring.",
+    "prerequisite_ids": [
+      "f_logic",
+      "f_tech_writing"
+    ],
+    "unlocks_ids": [
+      "ie_project_mgmt",
+      "sp_industrial_eng"
+    ]
+  },
+  {
+    "id": "ie_work_study",
+    "display_name": "Work Study & Time-Motion Analysis",
+    "tier": 1,
+    "subject_category": "IE",
+    "hrs": 55,
+    "asmt_count": 14,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "Method study, time standards, MTM systems, and work measurement for productivity improvement.",
+    "mastery": "Conduct time study. Develop standard time with allowances. Apply predetermined time systems (MOST/MTM-1).",
+    "prerequisite_ids": [
+      "f_tech_writing",
+      "f_stats_basic"
+    ],
+    "unlocks_ids": [
+      "ie_facilities"
+    ]
+  },
+  {
+    "id": "mat_biomaterials",
+    "display_name": "Biomaterials & Nanomaterials",
+    "tier": 1,
+    "subject_category": "MAT",
+    "hrs": 70,
+    "asmt_count": 16,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "Biocompatibility, scaffold materials, nanomaterial synthesis, quantum dots, and carbon nanostructures.",
+    "mastery": "Compare metals, ceramics, and polymers for implant use. Synthesize and characterize nanoparticles. Describe nanoscale effects.",
+    "prerequisite_ids": [
+      "mat_mechanical",
+      "f_bio_basic",
+      "mat_structure"
+    ],
+    "unlocks_ids": []
+  },
+  {
+    "id": "mat_characterization",
+    "display_name": "Materials Characterization",
+    "tier": 1,
+    "subject_category": "MAT",
+    "hrs": 65,
+    "asmt_count": 16,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "XRD, SEM/TEM, EDS, AFM, mechanical testing, and thermal analysis (DSC, TGA).",
+    "mastery": "Interpret SEM and XRD data. Perform and analyze tensile and hardness tests. Use DSC for phase transition analysis.",
+    "prerequisite_ids": [
+      "mat_structure",
+      "f_sci_method"
+    ],
+    "unlocks_ids": [
+      "sp_materials_sci"
+    ]
+  },
+  {
+    "id": "mat_electronic",
+    "display_name": "Electronic & Optical Materials",
+    "tier": 1,
+    "subject_category": "MAT",
+    "hrs": 80,
+    "asmt_count": 20,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "Semiconductors, dielectrics, magnetic materials, photovoltaics, and superconductors.",
+    "mastery": "Calculate band gap and carrier concentration. Analyze p-n junction under bias. Describe solar cell operation.",
+    "prerequisite_ids": [
+      "mat_structure",
+      "f_physics_waves",
+      "adv_linear_alg"
+    ],
+    "unlocks_ids": [
+      "sp_materials_sci"
+    ]
+  },
+  {
+    "id": "mat_mechanical",
+    "display_name": "Mechanical Behavior of Materials",
+    "tier": 1,
+    "subject_category": "MAT",
+    "hrs": 80,
+    "asmt_count": 20,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "Elastic/plastic deformation, fracture mechanics, fatigue, creep, and strengthening mechanisms.",
+    "mastery": "Apply fracture mechanics (K_IC). Perform fatigue life calculation. Predict creep rupture life.",
+    "prerequisite_ids": [
+      "mat_structure",
+      "me_mechanics_mats",
+      "adv_stats_eng"
+    ],
+    "unlocks_ids": [
+      "mat_biomaterials",
+      "sp_materials_sci"
+    ]
+  },
+  {
+    "id": "mat_processing",
+    "display_name": "Materials Processing",
+    "tier": 1,
+    "subject_category": "MAT",
+    "hrs": 70,
+    "asmt_count": 18,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "Heat treatment, forming, casting, welding metallurgy, thin film deposition, and powder processing.",
+    "mastery": "Design a heat treatment cycle for steel. Predict weld zone microstructure. Describe PVD/CVD thin film processes.",
+    "prerequisite_ids": [
+      "mat_structure",
+      "me_manufacturing"
+    ],
+    "unlocks_ids": [
+      "sp_materials_sci"
+    ]
+  },
+  {
+    "id": "mat_structure",
+    "display_name": "Structure of Materials",
+    "tier": 1,
+    "subject_category": "MAT",
+    "hrs": 75,
+    "asmt_count": 20,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "Crystal structures, defects, diffusion, phase diagrams, and microstructure.",
+    "mastery": "Interpret phase diagrams. Calculate diffusion distances. Identify crystal structures from XRD patterns.",
+    "prerequisite_ids": [
+      "f_chem_general",
+      "f_physics_waves",
+      "f_calculus1"
+    ],
+    "unlocks_ids": [
+      "mat_mechanical",
+      "mat_processing",
+      "mat_electronic",
+      "mat_characterization",
+      "mat_biomaterials",
+      "sp_materials_sci"
+    ]
+  },
+  {
+    "id": "adv_complex_anal",
+    "display_name": "Complex Analysis",
+    "tier": 1,
+    "subject_category": "MATH",
+    "hrs": 75,
+    "asmt_count": 18,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "Complex functions, contour integration, residues, conformal mapping, and Z-transforms. Used in signal processing, control theory, and fluid dynamics.",
+    "mastery": "Apply Cauchy's theorem. Evaluate integrals using residues. Understand conformal mappings.",
+    "prerequisite_ids": [
+      "f_calculus2",
+      "adv_diff_eq"
+    ],
+    "unlocks_ids": [
+      "ee_signals"
+    ]
+  },
+  {
+    "id": "adv_diff_eq",
+    "display_name": "Differential Equations",
+    "tier": 1,
+    "subject_category": "MATH",
+    "hrs": 100,
+    "asmt_count": 28,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "ODEs, PDEs, Laplace transforms, and systems of equations. Models vibration, heat transfer, fluid flow, and circuit dynamics.",
+    "mastery": "Solve 1st and 2nd order ODEs analytically. Apply Laplace transforms. Solve simple PDEs by separation of variables.",
+    "prerequisite_ids": [
+      "f_calculus2",
+      "adv_linear_alg"
+    ],
+    "unlocks_ids": [
+      "adv_numerical",
+      "adv_complex_anal",
+      "me_heat_transfer",
+      "me_vibrations",
+      "ee_electromagnetics",
+      "ee_control",
+      "che_transport",
+      "che_kinetics",
+      "che_process_control",
+      "aero_flight_mech",
+      "aero_orbital",
+      "enve_hydrology",
+      "nuke_transport",
+      "rob_dynamics_ctrl",
+      "adv_systems_model"
+    ]
+  },
+  {
+    "id": "adv_discrete",
+    "display_name": "Discrete Mathematics",
+    "tier": 1,
+    "subject_category": "MATH",
+    "hrs": 75,
+    "asmt_count": 20,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "Graph theory, combinatorics, number theory, and formal logic. Foundation for computer engineering, network design, and algorithm analysis.",
+    "mastery": "Analyze graph connectivity and spanning trees. Count using permutations/combinations. Prove statements by induction.",
+    "prerequisite_ids": [
+      "f_algebra2",
+      "f_logic"
+    ],
+    "unlocks_ids": [
+      "ee_digital",
+      "ie_operations",
+      "rob_planning"
+    ]
+  },
+  {
+    "id": "adv_linear_alg",
+    "display_name": "Linear Algebra",
+    "tier": 1,
+    "subject_category": "MATH",
+    "hrs": 90,
+    "asmt_count": 25,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "Matrices, determinants, eigenvalues/eigenvectors, vector spaces, and linear transformations. The language of structural analysis, FEA, ML, and control systems.",
+    "mastery": "Solve systems via row reduction. Find eigenvalues and eigenvectors. Apply SVD. Understand coordinate transformations.",
+    "prerequisite_ids": [
+      "f_algebra2",
+      "f_calculus1"
+    ],
+    "unlocks_ids": [
+      "adv_diff_eq",
+      "adv_numerical",
+      "adv_optimization",
+      "adv_stats_eng",
+      "me_vibrations",
+      "ee_control",
+      "ee_vlsi",
+      "ce_structural",
+      "aero_structures",
+      "bme_medical_imaging",
+      "mat_electronic",
+      "rob_kinematics",
+      "rob_perception",
+      "adv_fea",
+      "adv_systems_model"
+    ]
+  },
+  {
+    "id": "adv_multivariable",
+    "display_name": "Multivariable Calculus",
+    "tier": 1,
+    "subject_category": "MATH",
+    "hrs": 90,
+    "asmt_count": 24,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "Partial derivatives, multiple integrals, vector calculus, Green's/Stokes'/Divergence theorems. Used in fluid mechanics, electromagnetics, and heat transfer.",
+    "mastery": "Compute gradient, divergence, curl. Evaluate double and triple integrals. Apply fundamental theorems of vector calculus.",
+    "prerequisite_ids": [
+      "f_calculus1",
+      "f_calculus2"
+    ],
+    "unlocks_ids": [
+      "me_fluid",
+      "ee_electromagnetics",
+      "aero_aero",
+      "adv_cfd"
+    ]
+  },
+  {
+    "id": "adv_numerical",
+    "display_name": "Numerical Methods",
+    "tier": 1,
+    "subject_category": "MATH",
+    "hrs": 80,
+    "asmt_count": 20,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "Root-finding, interpolation, numerical integration, solving ODEs/PDEs numerically, and matrix decomposition.",
+    "mastery": "Implement Newton-Raphson, Runge-Kutta, and finite difference methods. Assess numerical stability and error.",
+    "prerequisite_ids": [
+      "adv_linear_alg",
+      "adv_diff_eq"
+    ],
+    "unlocks_ids": [
+      "nuke_transport",
+      "nuke_reactor",
+      "adv_fea",
+      "adv_cfd"
+    ]
+  },
+  {
+    "id": "adv_optimization",
+    "display_name": "Optimization & Linear Programming",
+    "tier": 1,
+    "subject_category": "MATH",
+    "hrs": 80,
+    "asmt_count": 20,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "Constrained and unconstrained optimization, linear programming, simplex method, and gradient descent.",
+    "mastery": "Formulate and solve LP problems. Apply KKT conditions for constrained optimization. Implement gradient descent.",
+    "prerequisite_ids": [
+      "adv_linear_alg",
+      "f_calculus1"
+    ],
+    "unlocks_ids": [
+      "ie_operations",
+      "ie_supply_chain",
+      "rob_planning"
+    ]
+  },
+  {
+    "id": "adv_stats_eng",
+    "display_name": "Engineering Statistics",
+    "tier": 1,
+    "subject_category": "MATH",
+    "hrs": 70,
+    "asmt_count": 18,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "Regression, design of experiments (DOE), reliability statistics, statistical process control, and hypothesis testing applied to engineering data.",
+    "mastery": "Conduct DOE and ANOVA. Fit regression models. Calculate MTBF. Build control charts (X-bar, R).",
+    "prerequisite_ids": [
+      "f_stats_basic",
+      "adv_linear_alg"
+    ],
+    "unlocks_ids": [
+      "me_machine_design",
+      "ce_geotech",
+      "ce_hydraulics",
+      "ce_construction_mgmt",
+      "che_process_design",
+      "bme_reg_affairs",
+      "enve_air",
+      "enve_sustainability",
+      "ie_operations",
+      "ie_quality",
+      "ie_supply_chain",
+      "mat_mechanical",
+      "nuke_safety"
+    ]
+  },
+  {
+    "id": "me_dynamics",
+    "display_name": "Dynamics",
+    "tier": 1,
+    "subject_category": "ME",
+    "hrs": 75,
+    "asmt_count": 20,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "Kinematics and kinetics of particles and rigid bodies, work-energy and impulse-momentum methods, and vibration introduction.",
+    "mastery": "Solve planar rigid-body kinematics. Apply work-energy theorem to mechanisms. Analyze projectile and circular motion.",
+    "prerequisite_ids": [
+      "me_statics",
+      "f_calculus1"
+    ],
+    "unlocks_ids": [
+      "me_mechanics_mats",
+      "me_vibrations",
+      "aero_flight_mech",
+      "rob_kinematics",
+      "rob_actuators",
+      "sp_mech_eng"
+    ]
+  },
+  {
+    "id": "me_fluid",
+    "display_name": "Fluid Mechanics",
+    "tier": 1,
+    "subject_category": "ME",
+    "hrs": 90,
+    "asmt_count": 24,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "Fluid statics, continuity, Bernoulli, momentum, viscous flow, pipe systems, dimensional analysis, and turbomachinery introduction.",
+    "mastery": "Apply Bernoulli and momentum equations. Solve pipe flow problems using Moody chart. Perform dimensional analysis.",
+    "prerequisite_ids": [
+      "me_thermo",
+      "adv_multivariable",
+      "f_physics_mech"
+    ],
+    "unlocks_ids": [
+      "me_heat_transfer",
+      "ce_hydraulics",
+      "ce_env_eng",
+      "che_transport",
+      "aero_aero",
+      "aero_propulsion",
+      "enve_water",
+      "enve_hydrology",
+      "nuke_thermal",
+      "adv_cfd",
+      "sp_mech_eng",
+      "sp_petroleum_eng"
+    ]
+  },
+  {
+    "id": "me_heat_transfer",
+    "display_name": "Heat Transfer",
+    "tier": 1,
+    "subject_category": "ME",
+    "hrs": 85,
+    "asmt_count": 22,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "Conduction, convection, radiation, heat exchangers, and coupled thermal systems. Essential for thermal management in all engineering.",
+    "mastery": "Solve 1D conduction problems. Calculate convective heat transfer coefficients. Design simple heat exchangers.",
+    "prerequisite_ids": [
+      "me_thermo",
+      "me_fluid",
+      "adv_diff_eq"
+    ],
+    "unlocks_ids": [
+      "che_transport",
+      "nuke_thermal",
+      "sp_mech_eng"
+    ]
+  },
+  {
+    "id": "me_machine_design",
+    "display_name": "Machine Design",
+    "tier": 1,
+    "subject_category": "ME",
+    "hrs": 80,
+    "asmt_count": 20,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "Fatigue analysis, shaft design, bearings, gears, fasteners, springs, clutches, and tolerancing. Translates analysis into physical components.",
+    "mastery": "Apply Goodman diagram for fatigue. Size shafts and select bearings. Design gear trains for torque/speed requirements.",
+    "prerequisite_ids": [
+      "me_mechanics_mats",
+      "adv_stats_eng"
+    ],
+    "unlocks_ids": [
+      "sp_mech_eng",
+      "sp_mfg_eng"
+    ]
+  },
+  {
+    "id": "me_manufacturing",
+    "display_name": "Manufacturing Processes",
+    "tier": 1,
+    "subject_category": "ME",
+    "hrs": 70,
+    "asmt_count": 18,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "Casting, forming, machining, welding, polymer processing, and additive manufacturing. How designed parts are actually made.",
+    "mastery": "Select appropriate manufacturing process for a given geometry/material/volume. Estimate cost and cycle time.",
+    "prerequisite_ids": [
+      "me_mechanics_mats",
+      "adv_cad"
+    ],
+    "unlocks_ids": [
+      "mat_processing",
+      "sp_mfg_eng"
+    ]
+  },
+  {
+    "id": "me_mechanics_mats",
+    "display_name": "Mechanics of Materials",
+    "tier": 1,
+    "subject_category": "ME",
+    "hrs": 80,
+    "asmt_count": 22,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "Stress, strain, Hooke's law, bending, shear, torsion, buckling, and failure criteria. Foundation for structural and component design.",
+    "mastery": "Draw shear-force and bending-moment diagrams. Calculate deflections. Apply von Mises and Tresca failure criteria.",
+    "prerequisite_ids": [
+      "me_statics",
+      "me_dynamics"
+    ],
+    "unlocks_ids": [
+      "me_machine_design",
+      "me_manufacturing",
+      "ce_structural",
+      "ce_concrete",
+      "ce_steel",
+      "aero_structures",
+      "bme_biomechanics",
+      "bme_biomaterials",
+      "mat_mechanical",
+      "adv_fea",
+      "sp_mech_eng"
+    ]
+  },
+  {
+    "id": "me_statics",
+    "display_name": "Statics",
+    "tier": 1,
+    "subject_category": "ME",
+    "hrs": 70,
+    "asmt_count": 20,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "Equilibrium of rigid bodies, free-body diagrams, trusses, frames, and friction. The starting point for structural and mechanical analysis.",
+    "mastery": "Draw complete FBDs. Solve 3D equilibrium problems. Analyze pin-jointed trusses by method of joints and sections.",
+    "prerequisite_ids": [
+      "f_physics_mech",
+      "f_calculus1"
+    ],
+    "unlocks_ids": [
+      "me_dynamics",
+      "me_mechanics_mats",
+      "ce_structural",
+      "bme_biomechanics",
+      "sp_mech_eng"
+    ]
+  },
+  {
+    "id": "me_thermo",
+    "display_name": "Thermodynamics",
+    "tier": 1,
+    "subject_category": "ME",
+    "hrs": 90,
+    "asmt_count": 24,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "Laws of thermodynamics, thermodynamic properties, power cycles (Rankine, Brayton, Otto), refrigeration, and mixtures.",
+    "mastery": "Analyze Rankine and Brayton cycles for efficiency. Apply first and second laws to open and closed systems. Use steam tables.",
+    "prerequisite_ids": [
+      "f_calculus1",
+      "f_physics_mech",
+      "f_chem_general"
+    ],
+    "unlocks_ids": [
+      "me_fluid",
+      "me_heat_transfer",
+      "che_thermo",
+      "aero_propulsion",
+      "sp_mech_eng"
+    ]
+  },
+  {
+    "id": "me_vibrations",
+    "display_name": "Mechanical Vibrations",
+    "tier": 1,
+    "subject_category": "ME",
+    "hrs": 80,
+    "asmt_count": 20,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "Free and forced vibration, damping, resonance, multi-DOF systems, and modal analysis. Critical for rotating machinery and structural dynamics.",
+    "mastery": "Analyze SDOF and 2DOF free/forced vibration. Find natural frequencies and mode shapes. Design vibration isolators.",
+    "prerequisite_ids": [
+      "me_dynamics",
+      "adv_diff_eq",
+      "adv_linear_alg"
+    ],
+    "unlocks_ids": [
+      "aero_structures"
+    ]
+  },
+  {
+    "id": "nuke_physics",
+    "display_name": "Nuclear Physics & Reactions",
+    "tier": 1,
+    "subject_category": "NUKE",
+    "hrs": 85,
+    "asmt_count": 22,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "Nuclear structure, radioactive decay, nuclear reactions, cross sections, fission, and fusion.",
+    "mastery": "Calculate decay chains and activities. Determine Q-values for reactions. Interpret neutron cross-section data.",
+    "prerequisite_ids": [
+      "f_physics_waves",
+      "f_calculus2",
+      "f_chem_general"
+    ],
+    "unlocks_ids": [
+      "nuke_transport",
+      "nuke_reactor",
+      "sp_nuclear_eng"
+    ]
+  },
+  {
+    "id": "nuke_reactor",
+    "display_name": "Nuclear Reactor Theory",
+    "tier": 1,
+    "subject_category": "NUKE",
+    "hrs": 90,
+    "asmt_count": 24,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "Criticality, reactivity coefficients, reactor kinetics, neutron moderation, fuel management, and reactor types.",
+    "mastery": "Solve criticality problem using four-factor formula. Analyze point kinetics. Compare PWR, BWR, and fast reactor designs.",
+    "prerequisite_ids": [
+      "nuke_physics",
+      "nuke_transport",
+      "adv_numerical"
+    ],
+    "unlocks_ids": [
+      "nuke_thermal",
+      "nuke_safety",
+      "sp_nuclear_eng"
+    ]
+  },
+  {
+    "id": "nuke_safety",
+    "display_name": "Nuclear Safety & Regulation",
+    "tier": 1,
+    "subject_category": "NUKE",
+    "hrs": 70,
+    "asmt_count": 16,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "Defense-in-depth, probabilistic risk assessment (PRA), NRC regulations, and emergency planning.",
+    "mastery": "Build a simple fault tree and event tree. Interpret PRA results. Apply NRC 10 CFR requirements to a design scenario.",
+    "prerequisite_ids": [
+      "f_tech_writing",
+      "adv_stats_eng",
+      "nuke_reactor"
+    ],
+    "unlocks_ids": [
+      "sp_nuclear_eng"
+    ]
+  },
+  {
+    "id": "nuke_thermal",
+    "display_name": "Nuclear Thermal-Hydraulics",
+    "tier": 1,
+    "subject_category": "NUKE",
+    "hrs": 80,
+    "asmt_count": 20,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "Heat generation in fuel, coolant flow, CHF, decay heat, and safety system analysis.",
+    "mastery": "Calculate fuel pin temperature distribution. Determine DNB margin. Analyze loss-of-coolant accident sequence.",
+    "prerequisite_ids": [
+      "me_fluid",
+      "me_heat_transfer",
+      "nuke_reactor"
+    ],
+    "unlocks_ids": [
+      "sp_nuclear_eng"
+    ]
+  },
+  {
+    "id": "nuke_transport",
+    "display_name": "Radiation Transport & Shielding",
+    "tier": 1,
+    "subject_category": "NUKE",
+    "hrs": 85,
+    "asmt_count": 22,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "Neutron and photon transport, Boltzmann equation, Monte Carlo methods, and shielding design.",
+    "mastery": "Apply neutron diffusion theory. Design gamma shielding. Use Monte Carlo code (MCNP/OpenMC) for a shielding problem.",
+    "prerequisite_ids": [
+      "nuke_physics",
+      "adv_diff_eq",
+      "adv_numerical"
+    ],
+    "unlocks_ids": [
+      "nuke_reactor",
+      "sp_nuclear_eng"
+    ]
+  },
+  {
+    "id": "rob_actuators",
+    "display_name": "Actuators, Sensors & Mechanisms",
+    "tier": 1,
+    "subject_category": "ROB",
+    "hrs": 70,
+    "asmt_count": 16,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "DC/stepper/servo motors, encoders, IMUs, force/torque sensors, drive electronics, and mechanism design.",
+    "mastery": "Size actuators for a given load. Interface encoders and IMUs. Design a compliant mechanism.",
+    "prerequisite_ids": [
+      "ee_microcontrollers",
+      "ee_electronics",
+      "me_dynamics"
+    ],
+    "unlocks_ids": [
+      "sp_robotics_eng"
+    ]
+  },
+  {
+    "id": "rob_dynamics_ctrl",
+    "display_name": "Robot Dynamics & Control",
+    "tier": 1,
+    "subject_category": "ROB",
+    "hrs": 85,
+    "asmt_count": 22,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "Lagrangian dynamics, computed-torque control, PD/PID joint control, force control, and impedance control.",
+    "mastery": "Derive equations of motion for a 3-DOF arm. Design computed-torque controller. Implement impedance control.",
+    "prerequisite_ids": [
+      "rob_kinematics",
+      "adv_diff_eq",
+      "ee_control"
+    ],
+    "unlocks_ids": [
+      "rob_ros",
+      "sp_robotics_eng"
+    ]
+  },
+  {
+    "id": "rob_kinematics",
+    "display_name": "Robot Kinematics",
+    "tier": 1,
+    "subject_category": "ROB",
+    "hrs": 80,
+    "asmt_count": 20,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "Forward/inverse kinematics, DH parameters, Jacobians, and workspace analysis for serial and parallel manipulators.",
+    "mastery": "Derive FK/IK for 6-DOF robot using DH convention. Compute Jacobian. Analyze workspace and singularities.",
+    "prerequisite_ids": [
+      "adv_linear_alg",
+      "me_dynamics",
+      "f_calculus1"
+    ],
+    "unlocks_ids": [
+      "rob_dynamics_ctrl",
+      "rob_planning",
+      "rob_ros",
+      "sp_robotics_eng"
+    ]
+  },
+  {
+    "id": "rob_perception",
+    "display_name": "Robot Perception & Computer Vision",
+    "tier": 1,
+    "subject_category": "ROB",
+    "hrs": 85,
+    "asmt_count": 20,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "Camera models, image processing, feature detection, stereo vision, point clouds, SLAM, and deep learning for perception.",
+    "mastery": "Calibrate a camera. Implement stereo depth estimation. Run SLAM on a mobile robot. Deploy a detection network.",
+    "prerequisite_ids": [
+      "adv_prog_eng",
+      "adv_linear_alg",
+      "ee_signals"
+    ],
+    "unlocks_ids": [
+      "sp_robotics_eng"
+    ]
+  },
+  {
+    "id": "rob_planning",
+    "display_name": "Motion Planning",
+    "tier": 1,
+    "subject_category": "ROB",
+    "hrs": 75,
+    "asmt_count": 18,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "Configuration space, sampling-based planners (RRT, PRM), potential fields, trajectory optimization, and task planning.",
+    "mastery": "Implement RRT for a 2D environment. Generate smooth trajectories. Plan multi-step pick-and-place tasks.",
+    "prerequisite_ids": [
+      "rob_kinematics",
+      "adv_optimization",
+      "adv_discrete"
+    ],
+    "unlocks_ids": [
+      "sp_robotics_eng"
+    ]
+  },
+  {
+    "id": "rob_ros",
+    "display_name": "ROS & Robot Software",
+    "tier": 1,
+    "subject_category": "ROB",
+    "hrs": 70,
+    "asmt_count": 14,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "ROS2 architecture, nodes/topics/services/actions, simulation with Gazebo, and robot software integration.",
+    "mastery": "Build a ROS2 workspace with custom nodes. Simulate a robot in Gazebo. Integrate perception, planning, and control stacks.",
+    "prerequisite_ids": [
+      "adv_prog_eng",
+      "rob_kinematics",
+      "rob_dynamics_ctrl"
+    ],
+    "unlocks_ids": [
+      "sp_robotics_eng"
+    ]
+  },
+  {
+    "id": "sp_aero_eng",
+    "display_name": "Aerospace Engineering",
+    "tier": 2,
+    "subject_category": "AERO",
+    "hrs": null,
+    "asmt_count": 0,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "Design of aircraft and spacecraft \u2014 aerodynamics, structures, propulsion, flight mechanics, and avionics.",
+    "mastery": "Perform conceptual design of an aircraft or spacecraft mission. Integrate all subsystems.",
+    "prerequisite_ids": [
+      "aero_aero",
+      "aero_flight_mech",
+      "aero_propulsion",
+      "aero_structures",
+      "aero_orbital",
+      "aero_avionics",
+      "adv_fea",
+      "adv_cfd",
+      "adv_systems_model"
+    ],
+    "unlocks_ids": [
+      "hub_bs_eng",
+      "hub_ms_eng",
+      "hub_phd_eng"
+    ]
+  },
+  {
+    "id": "sp_bio_eng",
+    "display_name": "Biomedical Engineering",
+    "tier": 2,
+    "subject_category": "BME",
+    "hrs": null,
+    "asmt_count": 0,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "Application of engineering principles to medicine and biology \u2014 medical devices, imaging, prosthetics, and tissue engineering.",
+    "mastery": "Design a medical device through concept, prototyping, and regulatory pathway. Characterize biological performance.",
+    "prerequisite_ids": [
+      "bme_physiology",
+      "bme_biomechanics",
+      "bme_bioinstrumentation",
+      "bme_biomaterials",
+      "bme_medical_imaging",
+      "bme_reg_affairs",
+      "adv_fea"
+    ],
+    "unlocks_ids": [
+      "hub_bs_eng",
+      "hub_ms_eng",
+      "hub_phd_eng"
+    ]
+  },
+  {
+    "id": "sp_civil_eng",
+    "display_name": "Civil Engineering",
+    "tier": 2,
+    "subject_category": "CE",
+    "hrs": null,
+    "asmt_count": 0,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "Design and construction of infrastructure \u2014 buildings, bridges, roads, water systems, and environmental systems.",
+    "mastery": "Complete FE Exam-level competency across structural analysis, geotechnical, hydraulics, and transportation.",
+    "prerequisite_ids": [
+      "ce_structural",
+      "ce_geotech",
+      "ce_hydraulics",
+      "ce_transport",
+      "ce_concrete",
+      "adv_fea"
+    ],
+    "unlocks_ids": [
+      "hub_bs_eng",
+      "hub_ms_eng",
+      "hub_cert_eng"
+    ]
+  },
+  {
+    "id": "sp_structural_eng",
+    "display_name": "Structural Engineering",
+    "tier": 2,
+    "subject_category": "CE",
+    "hrs": null,
+    "asmt_count": 0,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "Advanced structural analysis and design for buildings, bridges, and infrastructure. Typically a post-graduate specialization.",
+    "mastery": "Design complex structural systems in steel and concrete. Perform seismic analysis. Meet professional engineering standards.",
+    "prerequisite_ids": [
+      "ce_steel",
+      "ce_concrete",
+      "ce_structural",
+      "adv_fea"
+    ],
+    "unlocks_ids": [
+      "hub_bs_eng",
+      "hub_ms_eng"
+    ]
+  },
+  {
+    "id": "sp_chem_eng",
+    "display_name": "Chemical Engineering",
+    "tier": 2,
+    "subject_category": "CHE",
+    "hrs": null,
+    "asmt_count": 0,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "Design and operation of processes that transform raw materials into useful products.",
+    "mastery": "Design a complete chemical process from reaction chemistry through separations, control, and economics.",
+    "prerequisite_ids": [
+      "che_mass_energy",
+      "che_thermo",
+      "che_transport",
+      "che_kinetics",
+      "che_separations",
+      "che_process_design",
+      "adv_cfd"
+    ],
+    "unlocks_ids": [
+      "hub_bs_eng",
+      "hub_ms_eng",
+      "hub_phd_eng"
+    ]
+  },
+  {
+    "id": "sp_petroleum_eng",
+    "display_name": "Petroleum Engineering",
+    "tier": 2,
+    "subject_category": "CHE",
+    "hrs": null,
+    "asmt_count": 0,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "Exploration, drilling, production, and reservoir engineering for oil and gas. Increasingly applied to geothermal and carbon capture.",
+    "mastery": "Perform reservoir simulation. Design drilling program. Optimize production through artificial lift.",
+    "prerequisite_ids": [
+      "che_process_design",
+      "che_thermo",
+      "me_fluid"
+    ],
+    "unlocks_ids": [
+      "hub_bs_eng"
+    ]
+  },
+  {
+    "id": "sp_comp_eng",
+    "display_name": "Computer Engineering",
+    "tier": 2,
+    "subject_category": "EE",
+    "hrs": null,
+    "asmt_count": 0,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "Hardware-software co-design, digital systems, embedded systems, and processor architecture.",
+    "mastery": "Design digital systems from spec through HDL implementation. Interface hardware with embedded software.",
+    "prerequisite_ids": [
+      "ee_digital",
+      "ee_microcontrollers",
+      "ee_vlsi",
+      "adv_cpp"
+    ],
+    "unlocks_ids": [
+      "hub_bs_eng"
+    ]
+  },
+  {
+    "id": "sp_elec_eng",
+    "display_name": "Electrical Engineering",
+    "tier": 2,
+    "subject_category": "EE",
+    "hrs": null,
+    "asmt_count": 0,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "Systems that generate, transmit, process, and use electrical energy and information.",
+    "mastery": "Complete FE Exam-level competency across circuits, signals, electromagnetics, power, and controls.",
+    "prerequisite_ids": [
+      "ee_circuits",
+      "ee_electronics",
+      "ee_signals",
+      "ee_power",
+      "ee_control",
+      "ee_electromagnetics",
+      "adv_systems_model"
+    ],
+    "unlocks_ids": [
+      "hub_bs_eng",
+      "hub_ms_eng",
+      "hub_phd_eng"
+    ]
+  },
+  {
+    "id": "sp_env_eng",
+    "display_name": "Environmental Engineering",
+    "tier": 2,
+    "subject_category": "ENVE",
+    "hrs": null,
+    "asmt_count": 0,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "Protection of the environment and public health through water/air/waste treatment, remediation, and sustainable design.",
+    "mastery": "Design integrated water and air treatment systems. Perform comprehensive environmental impact assessment.",
+    "prerequisite_ids": [
+      "enve_water",
+      "enve_air",
+      "enve_solid_waste",
+      "enve_sustainability",
+      "enve_hydrology",
+      "adv_cfd"
+    ],
+    "unlocks_ids": [
+      "hub_bs_eng"
+    ]
+  },
+  {
+    "id": "sp_industrial_eng",
+    "display_name": "Industrial & Systems Engineering",
+    "tier": 2,
+    "subject_category": "IE",
+    "hrs": null,
+    "asmt_count": 0,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "Optimization of complex systems of people, machines, materials, and energy for maximum efficiency and quality.",
+    "mastery": "Analyze and redesign a production system using lean, simulation, and OR tools. Demonstrate measurable improvement.",
+    "prerequisite_ids": [
+      "ie_operations",
+      "ie_quality",
+      "ie_supply_chain",
+      "ie_ergonomics",
+      "ie_systems_eng",
+      "ie_project_mgmt"
+    ],
+    "unlocks_ids": [
+      "hub_bs_eng",
+      "hub_cert_eng"
+    ]
+  },
+  {
+    "id": "sp_materials_sci",
+    "display_name": "Materials Science & Engineering",
+    "tier": 2,
+    "subject_category": "MAT",
+    "hrs": null,
+    "asmt_count": 0,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "Design and development of materials with tailored properties \u2014 metals, ceramics, polymers, composites, and nanomaterials.",
+    "mastery": "Select and specify materials for engineering applications. Design processing routes to achieve target microstructures.",
+    "prerequisite_ids": [
+      "mat_structure",
+      "mat_mechanical",
+      "mat_processing",
+      "mat_electronic",
+      "mat_characterization",
+      "adv_fea"
+    ],
+    "unlocks_ids": [
+      "hub_bs_eng",
+      "hub_ms_eng",
+      "hub_phd_eng"
+    ]
+  },
+  {
+    "id": "sp_mech_eng",
+    "display_name": "Mechanical Engineering",
+    "tier": 2,
+    "subject_category": "ME",
+    "hrs": null,
+    "asmt_count": 0,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "Design and analysis of physical systems \u2014 machines, thermal systems, and structures. Broadest engineering discipline.",
+    "mastery": "Complete FE Exam-level competency across thermodynamics, mechanics, materials, and machine design.",
+    "prerequisite_ids": [
+      "adv_fea",
+      "adv_cfd",
+      "adv_systems_model",
+      "me_statics",
+      "me_dynamics",
+      "me_mechanics_mats",
+      "me_thermo",
+      "me_fluid",
+      "me_heat_transfer",
+      "me_machine_design"
+    ],
+    "unlocks_ids": [
+      "hub_bs_eng",
+      "hub_ms_eng",
+      "hub_phd_eng"
+    ]
+  },
+  {
+    "id": "sp_mfg_eng",
+    "display_name": "Manufacturing Engineering",
+    "tier": 2,
+    "subject_category": "ME",
+    "hrs": null,
+    "asmt_count": 0,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "Design of manufacturing systems and processes \u2014 from factory layout to CNC programming to quality systems.",
+    "mastery": "Design an end-to-end production process with documented quality system. Achieve target OEE.",
+    "prerequisite_ids": [
+      "me_manufacturing",
+      "me_machine_design",
+      "ie_quality"
+    ],
+    "unlocks_ids": [
+      "hub_bs_eng",
+      "hub_cert_eng"
+    ]
+  },
+  {
+    "id": "sp_nuclear_eng",
+    "display_name": "Nuclear Engineering",
+    "tier": 2,
+    "subject_category": "NUKE",
+    "hrs": null,
+    "asmt_count": 0,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "Design and operation of nuclear reactors and radiation systems for power generation, medicine, and research.",
+    "mastery": "Design a reactor core configuration. Perform safety analysis. Specify radiation protection measures.",
+    "prerequisite_ids": [
+      "nuke_physics",
+      "nuke_transport",
+      "nuke_reactor",
+      "nuke_thermal",
+      "nuke_safety"
+    ],
+    "unlocks_ids": [
+      "hub_bs_eng",
+      "hub_ms_eng",
+      "hub_phd_eng"
+    ]
+  },
+  {
+    "id": "sp_robotics_eng",
+    "display_name": "Robotics & Mechatronics",
+    "tier": 2,
+    "subject_category": "ROB",
+    "hrs": null,
+    "asmt_count": 0,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "Integration of mechanical, electrical, and computational systems to build autonomous and intelligent machines.",
+    "mastery": "Build a complete robotic system from hardware through software \u2014 kinematics, sensing, planning, and control.",
+    "prerequisite_ids": [
+      "rob_kinematics",
+      "rob_dynamics_ctrl",
+      "rob_perception",
+      "rob_planning",
+      "rob_actuators",
+      "rob_ros",
+      "adv_systems_model"
+    ],
+    "unlocks_ids": [
+      "hub_bs_eng",
+      "hub_ms_eng",
+      "hub_phd_eng"
+    ]
+  },
+  {
+    "id": "hub_bs_eng",
+    "display_name": "Bachelor of Science in Engineering",
+    "tier": 3,
+    "subject_category": "CRED",
+    "hrs": null,
+    "asmt_count": 0,
+    "edu_level": null,
+    "degree_level": "bs",
+    "summary": "4-year ABET-accredited engineering degree. Minimum credential for most professional engineering roles. Gateway to PE licensure.",
+    "mastery": "Pass FE Exam. Complete senior capstone design project. Meet ABET learning outcomes.",
+    "prerequisite_ids": [
+      "sp_mech_eng",
+      "sp_elec_eng",
+      "sp_comp_eng",
+      "sp_civil_eng",
+      "sp_structural_eng",
+      "sp_chem_eng",
+      "sp_aero_eng",
+      "sp_bio_eng",
+      "sp_env_eng",
+      "sp_industrial_eng",
+      "sp_materials_sci",
+      "sp_nuclear_eng",
+      "sp_robotics_eng",
+      "sp_mfg_eng",
+      "sp_petroleum_eng"
+    ],
+    "unlocks_ids": [
+      "hub_pe_license",
+      "car_mech_eng",
+      "car_thermal_eng",
+      "car_mfg_eng",
+      "car_automotive_eng",
+      "car_product_dev",
+      "car_elec_eng",
+      "car_power_eng",
+      "car_controls_eng",
+      "car_rf_eng",
+      "car_ic_designer",
+      "car_embedded_eng",
+      "car_avionics_eng",
+      "car_civil_eng",
+      "car_struct_eng",
+      "car_geotechnical",
+      "car_transport_eng",
+      "car_water_resources",
+      "car_chem_eng",
+      "car_process_eng",
+      "car_process_safety",
+      "car_pharma_mfg",
+      "car_petroleum_eng",
+      "car_aero_eng",
+      "car_propulsion_eng",
+      "car_flight_test",
+      "car_spacecraft_eng",
+      "car_guidance_nav",
+      "car_bme_eng",
+      "car_medical_device",
+      "car_clinical_eng",
+      "car_env_eng",
+      "car_sustainability",
+      "car_remediation",
+      "car_water_eng",
+      "car_industrial_eng",
+      "car_process_imp",
+      "car_supply_chain_eng",
+      "car_quality_eng",
+      "car_systems_eng",
+      "car_project_eng",
+      "car_materials_eng",
+      "car_metallurgist",
+      "car_composites_eng",
+      "car_semiconductor",
+      "car_nuclear_eng",
+      "car_radiation_safety",
+      "car_robotics_eng",
+      "car_mechatronics",
+      "car_tech_consultant"
+    ]
+  },
+  {
+    "id": "hub_cert_eng",
+    "display_name": "Professional Engineering Certification",
+    "tier": 3,
+    "subject_category": "CRED",
+    "hrs": null,
+    "asmt_count": 0,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "Industry-specific certifications: PMP, Six Sigma Black Belt, AWS Certified Welding Inspector, Certified Energy Manager, etc.",
+    "mastery": "Pass relevant certification exam. Meet experience requirements. Maintain continuing education.",
+    "prerequisite_ids": [
+      "sp_industrial_eng",
+      "sp_mfg_eng",
+      "sp_civil_eng"
+    ],
+    "unlocks_ids": [
+      "car_quality_eng"
+    ]
+  },
+  {
+    "id": "hub_ms_eng",
+    "display_name": "Master of Science in Engineering",
+    "tier": 3,
+    "subject_category": "CRED",
+    "hrs": null,
+    "asmt_count": 0,
+    "edu_level": null,
+    "degree_level": "ms",
+    "summary": "Advanced specialization degree. Required for research roles, faculty positions, and specialized technical leadership.",
+    "mastery": "Complete thesis or project demonstrating independent research capability in chosen specialty.",
+    "prerequisite_ids": [
+      "sp_mech_eng",
+      "sp_elec_eng",
+      "sp_civil_eng",
+      "sp_structural_eng",
+      "sp_chem_eng",
+      "sp_aero_eng",
+      "sp_bio_eng",
+      "sp_nuclear_eng",
+      "sp_robotics_eng",
+      "sp_materials_sci"
+    ],
+    "unlocks_ids": [
+      "car_ic_designer",
+      "car_guidance_nav",
+      "car_imaging_scientist",
+      "car_tissue_eng",
+      "car_systems_eng",
+      "car_semiconductor",
+      "car_fusion_eng",
+      "car_autonomy_eng",
+      "car_research_eng",
+      "car_tech_consultant"
+    ]
+  },
+  {
+    "id": "hub_pe_license",
+    "display_name": "Professional Engineer (PE) License",
+    "tier": 3,
+    "subject_category": "CRED",
+    "hrs": null,
+    "asmt_count": 0,
+    "edu_level": null,
+    "degree_level": null,
+    "summary": "State licensure required to offer engineering services to the public, stamp drawings, and lead engineering projects in regulated industries.",
+    "mastery": "Pass PE Exam. Accumulate 4 years of progressive engineering experience. Three professional references.",
+    "prerequisite_ids": [
+      "hub_bs_eng"
+    ],
+    "unlocks_ids": [
+      "car_civil_eng",
+      "car_struct_eng"
+    ]
+  },
+  {
+    "id": "hub_phd_eng",
+    "display_name": "PhD in Engineering",
+    "tier": 3,
+    "subject_category": "CRED",
+    "hrs": null,
+    "asmt_count": 0,
+    "edu_level": null,
+    "degree_level": "phd",
+    "summary": "Research doctorate. Required for tenure-track faculty, national lab research, and advanced R&D leadership.",
+    "mastery": "Original research contribution to the field. Dissertation defense. Publication record.",
+    "prerequisite_ids": [
+      "sp_mech_eng",
+      "sp_elec_eng",
+      "sp_chem_eng",
+      "sp_aero_eng",
+      "sp_bio_eng",
+      "sp_nuclear_eng",
+      "sp_materials_sci",
+      "sp_robotics_eng"
+    ],
+    "unlocks_ids": [
+      "car_tissue_eng",
+      "car_fusion_eng",
+      "car_autonomy_eng",
+      "car_research_eng",
+      "car_professor"
+    ]
+  },
+  {
+    "id": "car_aero_eng",
+    "display_name": "Aerospace Engineer",
+    "tier": 4,
+    "subject_category": "AERO",
+    "hrs": null,
+    "asmt_count": 0,
+    "edu_level": null,
+    "degree_level": "bs",
+    "summary": "Designs aircraft, spacecraft, and propulsion systems. Works across commercial aviation, defense, and space sectors.",
+    "mastery": null,
+    "prerequisite_ids": [
+      "hub_bs_eng"
+    ],
+    "unlocks_ids": []
+  },
+  {
+    "id": "car_flight_test",
+    "display_name": "Flight Test Engineer",
+    "tier": 4,
+    "subject_category": "AERO",
+    "hrs": null,
+    "asmt_count": 0,
+    "edu_level": null,
+    "degree_level": "bs",
+    "summary": "Plans and executes flight test campaigns to validate aircraft performance, handling qualities, and systems.",
+    "mastery": null,
+    "prerequisite_ids": [
+      "hub_bs_eng"
+    ],
+    "unlocks_ids": []
+  },
+  {
+    "id": "car_guidance_nav",
+    "display_name": "Guidance, Navigation & Control Engineer",
+    "tier": 4,
+    "subject_category": "AERO",
+    "hrs": null,
+    "asmt_count": 0,
+    "edu_level": null,
+    "degree_level": "ms",
+    "summary": "Designs guidance algorithms, navigation filters, and flight control laws for aircraft, missiles, and spacecraft.",
+    "mastery": null,
+    "prerequisite_ids": [
+      "hub_bs_eng",
+      "hub_ms_eng"
+    ],
+    "unlocks_ids": []
+  },
+  {
+    "id": "car_propulsion_eng",
+    "display_name": "Propulsion Engineer",
+    "tier": 4,
+    "subject_category": "AERO",
+    "hrs": null,
+    "asmt_count": 0,
+    "edu_level": null,
+    "degree_level": "bs",
+    "summary": "Designs and tests jet engines, rocket motors, and propulsion systems for aircraft and launch vehicles.",
+    "mastery": null,
+    "prerequisite_ids": [
+      "hub_bs_eng"
+    ],
+    "unlocks_ids": []
+  },
+  {
+    "id": "car_spacecraft_eng",
+    "display_name": "Spacecraft Systems Engineer",
+    "tier": 4,
+    "subject_category": "AERO",
+    "hrs": null,
+    "asmt_count": 0,
+    "edu_level": null,
+    "degree_level": "bs",
+    "summary": "Integrates spacecraft subsystems \u2014 power, thermal, comms, propulsion, and attitude control \u2014 into a coherent system.",
+    "mastery": null,
+    "prerequisite_ids": [
+      "hub_bs_eng"
+    ],
+    "unlocks_ids": []
+  },
+  {
+    "id": "car_bme_eng",
+    "display_name": "Biomedical Engineer",
+    "tier": 4,
+    "subject_category": "BME",
+    "hrs": null,
+    "asmt_count": 0,
+    "edu_level": null,
+    "degree_level": "bs",
+    "summary": "Develops medical devices and diagnostic equipment at the intersection of engineering and clinical medicine.",
+    "mastery": null,
+    "prerequisite_ids": [
+      "hub_bs_eng"
+    ],
+    "unlocks_ids": []
+  },
+  {
+    "id": "car_clinical_eng",
+    "display_name": "Clinical Engineer",
+    "tier": 4,
+    "subject_category": "BME",
+    "hrs": null,
+    "asmt_count": 0,
+    "edu_level": null,
+    "degree_level": "bs",
+    "summary": "Manages and maintains medical technology in hospitals. Advises on equipment procurement and safety.",
+    "mastery": null,
+    "prerequisite_ids": [
+      "hub_bs_eng"
+    ],
+    "unlocks_ids": []
+  },
+  {
+    "id": "car_imaging_scientist",
+    "display_name": "Medical Imaging Scientist",
+    "tier": 4,
+    "subject_category": "BME",
+    "hrs": null,
+    "asmt_count": 0,
+    "edu_level": null,
+    "degree_level": "ms",
+    "summary": "Develops and optimizes MRI, CT, and ultrasound systems and image reconstruction algorithms.",
+    "mastery": null,
+    "prerequisite_ids": [
+      "hub_ms_eng"
+    ],
+    "unlocks_ids": []
+  },
+  {
+    "id": "car_medical_device",
+    "display_name": "Medical Device Design Engineer",
+    "tier": 4,
+    "subject_category": "BME",
+    "hrs": null,
+    "asmt_count": 0,
+    "edu_level": null,
+    "degree_level": "bs",
+    "summary": "Leads design control, verification/validation, and regulatory submission for implants, diagnostics, and surgical tools.",
+    "mastery": null,
+    "prerequisite_ids": [
+      "hub_bs_eng"
+    ],
+    "unlocks_ids": []
+  },
+  {
+    "id": "car_tissue_eng",
+    "display_name": "Tissue Engineer / Regenerative Medicine Scientist",
+    "tier": 4,
+    "subject_category": "BME",
+    "hrs": null,
+    "asmt_count": 0,
+    "edu_level": null,
+    "degree_level": "phd",
+    "summary": "Develops cell-based therapies, organoids, and engineered tissues for drug testing and transplantation.",
+    "mastery": null,
+    "prerequisite_ids": [
+      "hub_ms_eng",
+      "hub_phd_eng"
+    ],
+    "unlocks_ids": []
+  },
+  {
+    "id": "car_civil_eng",
+    "display_name": "Civil Engineer",
+    "tier": 4,
+    "subject_category": "CE",
+    "hrs": null,
+    "asmt_count": 0,
+    "edu_level": null,
+    "degree_level": "bs",
+    "summary": "Plans, designs, and oversees construction of infrastructure \u2014 buildings, bridges, roads, dams, and utilities.",
+    "mastery": null,
+    "prerequisite_ids": [
+      "hub_bs_eng",
+      "hub_pe_license"
+    ],
+    "unlocks_ids": []
+  },
+  {
+    "id": "car_geotechnical",
+    "display_name": "Geotechnical Engineer",
+    "tier": 4,
+    "subject_category": "CE",
+    "hrs": null,
+    "asmt_count": 0,
+    "edu_level": null,
+    "degree_level": "bs",
+    "summary": "Evaluates subsurface conditions for foundations, tunnels, dams, and earthworks. Manages ground risk on construction projects.",
+    "mastery": null,
+    "prerequisite_ids": [
+      "hub_bs_eng"
+    ],
+    "unlocks_ids": []
+  },
+  {
+    "id": "car_struct_eng",
+    "display_name": "Structural Engineer",
+    "tier": 4,
+    "subject_category": "CE",
+    "hrs": null,
+    "asmt_count": 0,
+    "edu_level": null,
+    "degree_level": "bs",
+    "summary": "Analyzes and designs load-bearing systems for buildings, bridges, and infrastructure to resist gravity, wind, and seismic forces.",
+    "mastery": null,
+    "prerequisite_ids": [
+      "hub_bs_eng",
+      "hub_pe_license"
+    ],
+    "unlocks_ids": []
+  },
+  {
+    "id": "car_transport_eng",
+    "display_name": "Transportation Engineer",
+    "tier": 4,
+    "subject_category": "CE",
+    "hrs": null,
+    "asmt_count": 0,
+    "edu_level": null,
+    "degree_level": "bs",
+    "summary": "Plans and designs road, rail, and transit systems. Performs traffic analysis and intersection design.",
+    "mastery": null,
+    "prerequisite_ids": [
+      "hub_bs_eng"
+    ],
+    "unlocks_ids": []
+  },
+  {
+    "id": "car_water_resources",
+    "display_name": "Water Resources Engineer",
+    "tier": 4,
+    "subject_category": "CE",
+    "hrs": null,
+    "asmt_count": 0,
+    "edu_level": null,
+    "degree_level": "bs",
+    "summary": "Designs water supply, flood control, irrigation, and stormwater management systems.",
+    "mastery": null,
+    "prerequisite_ids": [
+      "hub_bs_eng"
+    ],
+    "unlocks_ids": []
+  },
+  {
+    "id": "car_chem_eng",
+    "display_name": "Chemical Engineer",
+    "tier": 4,
+    "subject_category": "CHE",
+    "hrs": null,
+    "asmt_count": 0,
+    "edu_level": null,
+    "degree_level": "bs",
+    "summary": "Designs and optimizes chemical processes for petrochemicals, pharmaceuticals, food, and specialty chemicals.",
+    "mastery": null,
+    "prerequisite_ids": [
+      "hub_bs_eng"
+    ],
+    "unlocks_ids": []
+  },
+  {
+    "id": "car_petroleum_eng",
+    "display_name": "Petroleum Engineer",
+    "tier": 4,
+    "subject_category": "CHE",
+    "hrs": null,
+    "asmt_count": 0,
+    "edu_level": null,
+    "degree_level": "bs",
+    "summary": "Develops methods for extracting oil and gas. Covers reservoir engineering, drilling, and production optimization.",
+    "mastery": null,
+    "prerequisite_ids": [
+      "hub_bs_eng"
+    ],
+    "unlocks_ids": []
+  },
+  {
+    "id": "car_pharma_mfg",
+    "display_name": "Pharmaceutical Manufacturing Engineer",
+    "tier": 4,
+    "subject_category": "CHE",
+    "hrs": null,
+    "asmt_count": 0,
+    "edu_level": null,
+    "degree_level": "bs",
+    "summary": "Scales up and validates drug manufacturing processes under GMP regulations.",
+    "mastery": null,
+    "prerequisite_ids": [
+      "hub_bs_eng"
+    ],
+    "unlocks_ids": []
+  },
+  {
+    "id": "car_process_eng",
+    "display_name": "Process Engineer",
+    "tier": 4,
+    "subject_category": "CHE",
+    "hrs": null,
+    "asmt_count": 0,
+    "edu_level": null,
+    "degree_level": "bs",
+    "summary": "Operates, optimizes, and troubleshoots chemical manufacturing processes.",
+    "mastery": null,
+    "prerequisite_ids": [
+      "hub_bs_eng"
+    ],
+    "unlocks_ids": []
+  },
+  {
+    "id": "car_process_safety",
+    "display_name": "Process Safety Engineer",
+    "tier": 4,
+    "subject_category": "CHE",
+    "hrs": null,
+    "asmt_count": 0,
+    "edu_level": null,
+    "degree_level": "bs",
+    "summary": "Identifies and mitigates hazards in chemical plants through HAZOP, PHA, and PSM compliance.",
+    "mastery": null,
+    "prerequisite_ids": [
+      "hub_bs_eng"
+    ],
+    "unlocks_ids": []
+  },
+  {
+    "id": "car_avionics_eng",
+    "display_name": "Avionics / Systems Engineer",
+    "tier": 4,
+    "subject_category": "EE",
+    "hrs": null,
+    "asmt_count": 0,
+    "edu_level": null,
+    "degree_level": "bs",
+    "summary": "Develops and integrates aircraft and spacecraft electronic systems \u2014 navigation, communication, and flight control.",
+    "mastery": null,
+    "prerequisite_ids": [
+      "hub_bs_eng"
+    ],
+    "unlocks_ids": []
+  },
+  {
+    "id": "car_controls_eng",
+    "display_name": "Controls / Automation Engineer",
+    "tier": 4,
+    "subject_category": "EE",
+    "hrs": null,
+    "asmt_count": 0,
+    "edu_level": null,
+    "degree_level": "bs",
+    "summary": "Designs feedback control systems, PLC/SCADA systems, and automation solutions for industrial and robotics applications.",
+    "mastery": null,
+    "prerequisite_ids": [
+      "hub_bs_eng"
+    ],
+    "unlocks_ids": []
+  },
+  {
+    "id": "car_elec_eng",
+    "display_name": "Electrical Engineer",
+    "tier": 4,
+    "subject_category": "EE",
+    "hrs": null,
+    "asmt_count": 0,
+    "edu_level": null,
+    "degree_level": "bs",
+    "summary": "Designs electrical systems, circuits, and power infrastructure across energy, industrial, and consumer electronics sectors.",
+    "mastery": null,
+    "prerequisite_ids": [
+      "hub_bs_eng"
+    ],
+    "unlocks_ids": []
+  },
+  {
+    "id": "car_embedded_eng",
+    "display_name": "Embedded Software / Firmware Engineer",
+    "tier": 4,
+    "subject_category": "EE",
+    "hrs": null,
+    "asmt_count": 0,
+    "edu_level": null,
+    "degree_level": "bs",
+    "summary": "Develops low-level software running on microcontrollers and processors for automotive, IoT, medical devices, and aerospace.",
+    "mastery": null,
+    "prerequisite_ids": [
+      "hub_bs_eng"
+    ],
+    "unlocks_ids": []
+  },
+  {
+    "id": "car_ic_designer",
+    "display_name": "IC / Chip Designer",
+    "tier": 4,
+    "subject_category": "EE",
+    "hrs": null,
+    "asmt_count": 0,
+    "edu_level": null,
+    "degree_level": "ms",
+    "summary": "Designs analog or digital integrated circuits for processors, ASICs, and custom silicon.",
+    "mastery": null,
+    "prerequisite_ids": [
+      "hub_bs_eng",
+      "hub_ms_eng"
+    ],
+    "unlocks_ids": []
+  },
+  {
+    "id": "car_power_eng",
+    "display_name": "Power Systems Engineer",
+    "tier": 4,
+    "subject_category": "EE",
+    "hrs": null,
+    "asmt_count": 0,
+    "edu_level": null,
+    "degree_level": "bs",
+    "summary": "Designs and operates electric power generation, transmission, and distribution systems including renewable energy integration.",
+    "mastery": null,
+    "prerequisite_ids": [
+      "hub_bs_eng"
+    ],
+    "unlocks_ids": []
+  },
+  {
+    "id": "car_rf_eng",
+    "display_name": "RF / Antenna Engineer",
+    "tier": 4,
+    "subject_category": "EE",
+    "hrs": null,
+    "asmt_count": 0,
+    "edu_level": null,
+    "degree_level": "bs",
+    "summary": "Designs radio frequency circuits, antennas, and wireless communication systems for telecom, radar, and satellites.",
+    "mastery": null,
+    "prerequisite_ids": [
+      "hub_bs_eng"
+    ],
+    "unlocks_ids": []
+  },
+  {
+    "id": "car_professor",
+    "display_name": "Engineering Professor",
+    "tier": 4,
+    "subject_category": "ENG",
+    "hrs": null,
+    "asmt_count": 0,
+    "edu_level": null,
+    "degree_level": "phd",
+    "summary": "Teaches and leads research programs at universities. Trains the next generation of engineers.",
+    "mastery": null,
+    "prerequisite_ids": [
+      "hub_phd_eng"
+    ],
+    "unlocks_ids": []
+  },
+  {
+    "id": "car_research_eng",
+    "display_name": "Research Engineer / Scientist",
+    "tier": 4,
+    "subject_category": "ENG",
+    "hrs": null,
+    "asmt_count": 0,
+    "edu_level": null,
+    "degree_level": "ms",
+    "summary": "Conducts applied R&D in industry or government labs \u2014 pushing the engineering frontier in specialized domains.",
+    "mastery": null,
+    "prerequisite_ids": [
+      "hub_ms_eng",
+      "hub_phd_eng"
+    ],
+    "unlocks_ids": []
+  },
+  {
+    "id": "car_tech_consultant",
+    "display_name": "Engineering Consultant",
+    "tier": 4,
+    "subject_category": "ENG",
+    "hrs": null,
+    "asmt_count": 0,
+    "edu_level": null,
+    "degree_level": "bs",
+    "summary": "Provides expert technical advice and problem-solving to industry clients across multiple sectors.",
+    "mastery": null,
+    "prerequisite_ids": [
+      "hub_bs_eng",
+      "hub_ms_eng"
+    ],
+    "unlocks_ids": []
+  },
+  {
+    "id": "car_env_eng",
+    "display_name": "Environmental Engineer",
+    "tier": 4,
+    "subject_category": "ENVE",
+    "hrs": null,
+    "asmt_count": 0,
+    "edu_level": null,
+    "degree_level": "bs",
+    "summary": "Designs solutions for water treatment, air quality, and site remediation. Works in consulting, government, and industry.",
+    "mastery": null,
+    "prerequisite_ids": [
+      "hub_bs_eng"
+    ],
+    "unlocks_ids": []
+  },
+  {
+    "id": "car_remediation",
+    "display_name": "Environmental Remediation Specialist",
+    "tier": 4,
+    "subject_category": "ENVE",
+    "hrs": null,
+    "asmt_count": 0,
+    "edu_level": null,
+    "degree_level": "bs",
+    "summary": "Designs and executes cleanup of contaminated soil and groundwater at Superfund and brownfield sites.",
+    "mastery": null,
+    "prerequisite_ids": [
+      "hub_bs_eng"
+    ],
+    "unlocks_ids": []
+  },
+  {
+    "id": "car_sustainability",
+    "display_name": "Sustainability Engineer",
+    "tier": 4,
+    "subject_category": "ENVE",
+    "hrs": null,
+    "asmt_count": 0,
+    "edu_level": null,
+    "degree_level": "bs",
+    "summary": "Drives decarbonization and circular economy strategies for industrial companies and infrastructure projects.",
+    "mastery": null,
+    "prerequisite_ids": [
+      "hub_bs_eng"
+    ],
+    "unlocks_ids": []
+  },
+  {
+    "id": "car_water_eng",
+    "display_name": "Water Treatment Engineer",
+    "tier": 4,
+    "subject_category": "ENVE",
+    "hrs": null,
+    "asmt_count": 0,
+    "edu_level": null,
+    "degree_level": "bs",
+    "summary": "Designs and operates municipal water and wastewater treatment plants.",
+    "mastery": null,
+    "prerequisite_ids": [
+      "hub_bs_eng"
+    ],
+    "unlocks_ids": []
+  },
+  {
+    "id": "car_industrial_eng",
+    "display_name": "Industrial Engineer",
+    "tier": 4,
+    "subject_category": "IE",
+    "hrs": null,
+    "asmt_count": 0,
+    "edu_level": null,
+    "degree_level": "bs",
+    "summary": "Optimizes production systems, supply chains, and business processes for efficiency, quality, and cost.",
+    "mastery": null,
+    "prerequisite_ids": [
+      "hub_bs_eng"
+    ],
+    "unlocks_ids": []
+  },
+  {
+    "id": "car_process_imp",
+    "display_name": "Process Improvement / Lean Engineer",
+    "tier": 4,
+    "subject_category": "IE",
+    "hrs": null,
+    "asmt_count": 0,
+    "edu_level": null,
+    "degree_level": "bs",
+    "summary": "Drives lean manufacturing, Six Sigma, and Kaizen initiatives to eliminate waste and improve throughput.",
+    "mastery": null,
+    "prerequisite_ids": [
+      "hub_bs_eng"
+    ],
+    "unlocks_ids": []
+  },
+  {
+    "id": "car_project_eng",
+    "display_name": "Engineering Project Manager",
+    "tier": 4,
+    "subject_category": "IE",
+    "hrs": null,
+    "asmt_count": 0,
+    "edu_level": null,
+    "degree_level": "bs",
+    "summary": "Leads engineering projects from initiation through delivery \u2014 managing scope, schedule, cost, and risk.",
+    "mastery": null,
+    "prerequisite_ids": [
+      "hub_bs_eng"
+    ],
+    "unlocks_ids": []
+  },
+  {
+    "id": "car_quality_eng",
+    "display_name": "Quality Engineer",
+    "tier": 4,
+    "subject_category": "IE",
+    "hrs": null,
+    "asmt_count": 0,
+    "edu_level": null,
+    "degree_level": "bs",
+    "summary": "Develops and maintains quality management systems, statistical process control, and product testing protocols.",
+    "mastery": null,
+    "prerequisite_ids": [
+      "hub_bs_eng",
+      "hub_cert_eng"
+    ],
+    "unlocks_ids": []
+  },
+  {
+    "id": "car_supply_chain_eng",
+    "display_name": "Supply Chain Engineer",
+    "tier": 4,
+    "subject_category": "IE",
+    "hrs": null,
+    "asmt_count": 0,
+    "edu_level": null,
+    "degree_level": "bs",
+    "summary": "Designs and optimizes supply networks, logistics, and inventory systems for global manufacturing.",
+    "mastery": null,
+    "prerequisite_ids": [
+      "hub_bs_eng"
+    ],
+    "unlocks_ids": []
+  },
+  {
+    "id": "car_systems_eng",
+    "display_name": "Systems Engineer",
+    "tier": 4,
+    "subject_category": "IE",
+    "hrs": null,
+    "asmt_count": 0,
+    "edu_level": null,
+    "degree_level": "ms",
+    "summary": "Architects and integrates complex engineered systems across aerospace, defense, automotive, and tech sectors.",
+    "mastery": null,
+    "prerequisite_ids": [
+      "hub_bs_eng",
+      "hub_ms_eng"
+    ],
+    "unlocks_ids": []
+  },
+  {
+    "id": "car_composites_eng",
+    "display_name": "Composites Engineer",
+    "tier": 4,
+    "subject_category": "MAT",
+    "hrs": null,
+    "asmt_count": 0,
+    "edu_level": null,
+    "degree_level": "bs",
+    "summary": "Designs carbon fiber, glass fiber, and polymer matrix composites for aerospace, automotive, and sporting applications.",
+    "mastery": null,
+    "prerequisite_ids": [
+      "hub_bs_eng"
+    ],
+    "unlocks_ids": []
+  },
+  {
+    "id": "car_materials_eng",
+    "display_name": "Materials Engineer",
+    "tier": 4,
+    "subject_category": "MAT",
+    "hrs": null,
+    "asmt_count": 0,
+    "edu_level": null,
+    "degree_level": "bs",
+    "summary": "Selects, tests, and develops materials for products and processes across aerospace, automotive, electronics, and biomedical sectors.",
+    "mastery": null,
+    "prerequisite_ids": [
+      "hub_bs_eng"
+    ],
+    "unlocks_ids": []
+  },
+  {
+    "id": "car_metallurgist",
+    "display_name": "Metallurgist",
+    "tier": 4,
+    "subject_category": "MAT",
+    "hrs": null,
+    "asmt_count": 0,
+    "edu_level": null,
+    "degree_level": "bs",
+    "summary": "Specializes in metal alloys \u2014 composition, processing, microstructure, and performance for structural and functional applications.",
+    "mastery": null,
+    "prerequisite_ids": [
+      "hub_bs_eng"
+    ],
+    "unlocks_ids": []
+  },
+  {
+    "id": "car_semiconductor",
+    "display_name": "Semiconductor Process Engineer",
+    "tier": 4,
+    "subject_category": "MAT",
+    "hrs": null,
+    "asmt_count": 0,
+    "edu_level": null,
+    "degree_level": "ms",
+    "summary": "Develops and controls semiconductor fabrication processes (lithography, etch, deposition) in wafer fab environments.",
+    "mastery": null,
+    "prerequisite_ids": [
+      "hub_bs_eng",
+      "hub_ms_eng"
+    ],
+    "unlocks_ids": []
+  },
+  {
+    "id": "car_automotive_eng",
+    "display_name": "Automotive Engineer",
+    "tier": 4,
+    "subject_category": "ME",
+    "hrs": null,
+    "asmt_count": 0,
+    "edu_level": null,
+    "degree_level": "bs",
+    "summary": "Develops vehicle systems \u2014 powertrain, chassis, body, NVH, and safety \u2014 for passenger and commercial vehicles.",
+    "mastery": null,
+    "prerequisite_ids": [
+      "hub_bs_eng"
+    ],
+    "unlocks_ids": []
+  },
+  {
+    "id": "car_mech_eng",
+    "display_name": "Mechanical Engineer",
+    "tier": 4,
+    "subject_category": "ME",
+    "hrs": null,
+    "asmt_count": 0,
+    "edu_level": null,
+    "degree_level": "bs",
+    "summary": "Designs, analyzes, and develops mechanical systems across automotive, aerospace, consumer products, and industrial sectors.",
+    "mastery": null,
+    "prerequisite_ids": [
+      "hub_bs_eng"
+    ],
+    "unlocks_ids": []
+  },
+  {
+    "id": "car_mfg_eng",
+    "display_name": "Manufacturing Engineer",
+    "tier": 4,
+    "subject_category": "ME",
+    "hrs": null,
+    "asmt_count": 0,
+    "edu_level": null,
+    "degree_level": "bs",
+    "summary": "Designs and optimizes manufacturing processes, tooling, and production systems for efficiency and quality.",
+    "mastery": null,
+    "prerequisite_ids": [
+      "hub_bs_eng"
+    ],
+    "unlocks_ids": []
+  },
+  {
+    "id": "car_product_dev",
+    "display_name": "Product Development Engineer",
+    "tier": 4,
+    "subject_category": "ME",
+    "hrs": null,
+    "asmt_count": 0,
+    "edu_level": null,
+    "degree_level": "bs",
+    "summary": "Leads design and development of new physical products from concept through manufacturing release.",
+    "mastery": null,
+    "prerequisite_ids": [
+      "hub_bs_eng"
+    ],
+    "unlocks_ids": []
+  },
+  {
+    "id": "car_thermal_eng",
+    "display_name": "Thermal / HVAC Engineer",
+    "tier": 4,
+    "subject_category": "ME",
+    "hrs": null,
+    "asmt_count": 0,
+    "edu_level": null,
+    "degree_level": "bs",
+    "summary": "Designs heating, ventilation, air conditioning, and thermal management systems for buildings, data centers, and vehicles.",
+    "mastery": null,
+    "prerequisite_ids": [
+      "hub_bs_eng"
+    ],
+    "unlocks_ids": []
+  },
+  {
+    "id": "car_fusion_eng",
+    "display_name": "Fusion Engineer",
+    "tier": 4,
+    "subject_category": "NUKE",
+    "hrs": null,
+    "asmt_count": 0,
+    "edu_level": null,
+    "degree_level": "phd",
+    "summary": "Develops plasma physics, magnet systems, and fusion reactor technology for commercial fusion.",
+    "mastery": null,
+    "prerequisite_ids": [
+      "hub_ms_eng",
+      "hub_phd_eng"
+    ],
+    "unlocks_ids": []
+  },
+  {
+    "id": "car_nuclear_eng",
+    "display_name": "Nuclear Engineer",
+    "tier": 4,
+    "subject_category": "NUKE",
+    "hrs": null,
+    "asmt_count": 0,
+    "edu_level": null,
+    "degree_level": "bs",
+    "summary": "Designs and operates nuclear reactors for power generation, naval propulsion, and research.",
+    "mastery": null,
+    "prerequisite_ids": [
+      "hub_bs_eng"
+    ],
+    "unlocks_ids": []
+  },
+  {
+    "id": "car_radiation_safety",
+    "display_name": "Radiation Protection / Health Physicist",
+    "tier": 4,
+    "subject_category": "NUKE",
+    "hrs": null,
+    "asmt_count": 0,
+    "edu_level": null,
+    "degree_level": "bs",
+    "summary": "Ensures safe use of radiation sources in power plants, hospitals, and research facilities.",
+    "mastery": null,
+    "prerequisite_ids": [
+      "hub_bs_eng"
+    ],
+    "unlocks_ids": []
+  },
+  {
+    "id": "car_autonomy_eng",
+    "display_name": "Autonomous Systems Engineer",
+    "tier": 4,
+    "subject_category": "ROB",
+    "hrs": null,
+    "asmt_count": 0,
+    "edu_level": null,
+    "degree_level": "phd",
+    "summary": "Develops self-driving vehicles, drones, and autonomous mobile robots \u2014 perception, planning, and control.",
+    "mastery": null,
+    "prerequisite_ids": [
+      "hub_ms_eng",
+      "hub_phd_eng"
+    ],
+    "unlocks_ids": []
+  },
+  {
+    "id": "car_mechatronics",
+    "display_name": "Mechatronics Engineer",
+    "tier": 4,
+    "subject_category": "ROB",
+    "hrs": null,
+    "asmt_count": 0,
+    "edu_level": null,
+    "degree_level": "bs",
+    "summary": "Integrates mechanical, electrical, and software systems into intelligent machines and products.",
+    "mastery": null,
+    "prerequisite_ids": [
+      "hub_bs_eng"
+    ],
+    "unlocks_ids": []
+  },
+  {
+    "id": "car_robotics_eng",
+    "display_name": "Robotics Engineer",
+    "tier": 4,
+    "subject_category": "ROB",
+    "hrs": null,
+    "asmt_count": 0,
+    "edu_level": null,
+    "degree_level": "bs",
+    "summary": "Designs robotic systems \u2014 hardware, kinematics, software, and integration \u2014 for manufacturing, logistics, and service robots.",
+    "mastery": null,
+    "prerequisite_ids": [
+      "hub_bs_eng"
+    ],
+    "unlocks_ids": []
+  }
+]

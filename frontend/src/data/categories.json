@@ -1,0 +1,98 @@
+[
+  {
+    "code": "MATH",
+    "name": "Mathematics",
+    "color": "#5577ee",
+    "sort_order": 1
+  },
+  {
+    "code": "SCI",
+    "name": "Science",
+    "color": "#44bb88",
+    "sort_order": 2
+  },
+  {
+    "code": "CS",
+    "name": "Computing",
+    "color": "#ee8833",
+    "sort_order": 3
+  },
+  {
+    "code": "ENG",
+    "name": "Eng Tools",
+    "color": "#8899bb",
+    "sort_order": 4
+  },
+  {
+    "code": "ME",
+    "name": "Mechanical",
+    "color": "#3399ff",
+    "sort_order": 5
+  },
+  {
+    "code": "EE",
+    "name": "Electrical",
+    "color": "#ffcc33",
+    "sort_order": 6
+  },
+  {
+    "code": "CE",
+    "name": "Civil",
+    "color": "#55cc77",
+    "sort_order": 7
+  },
+  {
+    "code": "CHE",
+    "name": "Chemical",
+    "color": "#ff5555",
+    "sort_order": 8
+  },
+  {
+    "code": "AERO",
+    "name": "Aerospace",
+    "color": "#9966ff",
+    "sort_order": 9
+  },
+  {
+    "code": "BME",
+    "name": "Biomedical",
+    "color": "#ff55aa",
+    "sort_order": 10
+  },
+  {
+    "code": "ENVE",
+    "name": "Environmental",
+    "color": "#44ccaa",
+    "sort_order": 11
+  },
+  {
+    "code": "IE",
+    "name": "Industrial",
+    "color": "#ff9944",
+    "sort_order": 12
+  },
+  {
+    "code": "MAT",
+    "name": "Materials",
+    "color": "#99cc44",
+    "sort_order": 13
+  },
+  {
+    "code": "NUKE",
+    "name": "Nuclear",
+    "color": "#ffaa44",
+    "sort_order": 14
+  },
+  {
+    "code": "ROB",
+    "name": "Robotics",
+    "color": "#44bbff",
+    "sort_order": 15
+  },
+  {
+    "code": "CRED",
+    "name": "Credentials",
+    "color": "#c8a84b",
+    "sort_order": 16
+  }
+]

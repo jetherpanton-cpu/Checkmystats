@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react'
-import { getGraph } from '../services/api'
+import { getGraph } from '../services/platform'
 import { buildGraphMaps } from '../utils/graph'
 import { computeNodePositions } from '../utils/layout'
 

@@ -1,5 +1,5 @@
 import { useRef, useCallback } from 'react'
-import { CANVAS_CENTER } from '../utils/layout'
+import { CANVAS_CENTER, OUTER_RADIUS } from '../utils/layout'
 
 const { CX, CY } = CANVAS_CENTER
 
@@ -30,10 +30,10 @@ export default function useCanvasView(wrapRef) {
 
   const resetView = useCallback(() => {
     if (!wrapRef.current) return
-    const R_PHDC = 1590
+    const span = OUTER_RADIUS * 2.15
     const ts = Math.min(
-      wrapRef.current.offsetWidth / (R_PHDC * 2.2),
-      wrapRef.current.offsetHeight / (R_PHDC * 2.2)
+      wrapRef.current.offsetWidth / span,
+      wrapRef.current.offsetHeight / span
     )
     animateTo(
       wrapRef.current.offsetWidth / 2 - CX * ts,

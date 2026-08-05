@@ -1,6 +1,6 @@
 // frontend/src/hooks/useSkillStatus.js
 import { useState, useEffect, useCallback } from 'react'
-import { getUserSkills, updateSkillStatus } from '../services/api'
+import { getUserSkills, updateSkillStatus } from '../services/platform'
 
 // Map legacy frontend strings to backend canonical values
 const TO_BACKEND = { notstarted: 'not_started', inprogress: 'in_progress', mastered: 'mastered' }

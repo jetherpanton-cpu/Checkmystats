@@ -7,96 +7,99 @@ where they can go, and the precise path to get there.
 
 ## Stack
 
-- **Frontend**: React + Vite + Tailwind CSS
-- **Backend**: Python + FastAPI + Supabase Python client
-- **Auth / DB**: Supabase (auth, Postgres, migrations, edge functions)
-- **Containers**: Docker + Docker Compose
-- **Deployment**: Vercel (frontend), Render.com (backend — webhook not yet configured)
+- **Frontend**: React + Vite + Tailwind CSS — self-contained, no runtime services
+- **Data**: the skill taxonomy ships with the bundle (`frontend/src/data/`)
+- **User progress**: the visitor's browser (localStorage), per local profile
+- **Deployment**: Vercel (static)
+
+The app runs entirely in the browser. There is no database, no API, and no
+third-party auth — nothing to provision and no keys to manage.
 
 ## Quick Start
 
 ```bash
-# 1. Copy env files
-cp backend/.env.example backend/.env
-cp frontend/.env.example frontend/.env
-# Fill in your Supabase credentials in both files
-
-# 2. Start containers
-docker-compose up --build
-
-# 3. Seed the database (first run only)
-docker-compose exec backend python -m seed.seed_taxonomy
+cd frontend
+npm install
+npm run dev
 ```
 
 Visit http://localhost:5173
-API docs: http://localhost:8000/docs
 
-## Deploying the frontend to Vercel
+## The data
 
-`vercel.json` at the repo root already points Vercel at the `frontend/`
-workspace, so import this repo with the **root directory left as-is** — do not
-set it to `frontend/`, or the config will be ignored.
+196 skills, 467 prerequisite edges and 16 subject categories live in
+`frontend/src/data/` as JSON. They are **generated**, not hand-written — the
+SQL migrations under `supabase/migrations/` remain the source of record:
 
-Set these environment variables in the Vercel project (Settings → Environment
-Variables), for Production **and** Preview:
+```bash
+python3 scripts/generate-data.py
+```
 
-| Variable | Value |
-|----------|-------|
-| `VITE_SUPABASE_URL` | Your Supabase project URL |
-| `VITE_SUPABASE_ANON_KEY` | Supabase anon (publishable) key |
-| `VITE_API_URL` | Public URL of the deployed FastAPI backend |
+Edit the migrations, re-run that, and commit the regenerated JSON. The script
+also re-applies two corrections to migration `009_add_degree_level.sql`, whose
+`WHERE tier = 3` clause targeted the credential hubs instead of the careers it
+was written for:
 
-`VITE_*` values are baked in at build time, so change one and you must redeploy.
+- credential hubs get their real level (the PhD hub is no longer labelled `bs`)
+- careers, which live at tier 4, get the intended `bs` default
 
-The backend is **not** deployed by Vercel — host it separately (Render, Fly,
-Railway, …). Once it's up, set `ALLOWED_ORIGINS` on the backend to your Vercel
-domain (comma-separated for multiple), e.g.
-`ALLOWED_ORIGINS=https://checkmystats.vercel.app`. Any `*.vercel.app` preview
-URL is already permitted by CORS.
+### Tiers
 
-Until `VITE_API_URL` points at a live backend, the sign-in page and Supabase
-auth work, but graph/skill data requests will fail.
+| Tier | Meaning | Count |
+|------|---------|-------|
+| 0 | Foundation (elementary → high school) | 27 |
+| 1 | Advanced / domain | 94 |
+| 2 | Specialization | 15 |
+| 3 | Credential (BS, MS, PhD, PE, cert) | 5 |
+| 4 | Career | 55 |
+
+## Local profiles
+
+The sign-in screen creates a **local profile** — a name and optional email kept
+in localStorage. It is not authentication: there is no password, no server, and
+no protection on the data. It exists so progress persists between visits and so
+two people sharing a browser keep separate progress. Entering the same email
+again restores that profile.
+
+## Deploying to Vercel
+
+`vercel.json` at the repo root points Vercel at the `frontend/` workspace, so
+import this repo with the **root directory left as-is** — do not set it to
+`frontend/`, or the config will be ignored.
+
+**No environment variables are required.** Build and deploy is the whole setup.
 
 ## Project Structure
 
 ```
 checkmystats/
-├── backend/
-│   ├── main.py            # FastAPI app + CORS
-│   ├── auth.py            # JWT middleware
-│   ├── database.py        # SQLAlchemy setup
-│   ├── schemas.py         # Pydantic models
-│   ├── routes/
-│   │   ├── nodes.py       # GET /nodes
-│   │   ├── paths.py       # GET /paths
-│   │   ├── search.py      # GET /search
-│   │   ├── categories.py  # GET /categories
-│   │   └── user.py        # /user/skills, /user/careers
-│   └── seed/
-│       └── seed_taxonomy.py
 ├── frontend/
 │   └── src/
+│       ├── data/          # Generated taxonomy: nodes, edges, categories
 │       ├── components/    # UI (MapCanvas, Sidebar, Header, …)
 │       ├── hooks/         # useGraph, useSkillStatus, useCareerPaths, …
-│       ├── services/      # api.js (JWT interceptor), supabase.js
-│       ├── contexts/      # AuthContext
+│       ├── services/      # platform.js (data access), storage.js (localStorage)
+│       ├── contexts/      # AuthContext (local profile)
 │       └── utils/         # graph.js, layout.js, constants.js
+├── scripts/
+│   └── generate-data.py   # migrations → frontend/src/data/*.json
 ├── supabase/
-│   ├── migrations/        # SQL schema + seed migrations
-│   └── functions/         # Edge functions (assessment, resume export)
+│   └── migrations/        # Source of record for the taxonomy
+├── backend/               # Unused by the app (see below)
 └── docker-compose.yml
 ```
 
-## API Routes
+## What is no longer wired up
 
-| Method | Path | Description |
-|--------|------|-------------|
-| GET | `/nodes` | All skill nodes |
-| GET | `/paths` | Prerequisite edges |
-| GET | `/search` | Search nodes |
-| GET | `/categories` | Subject categories |
-| GET | `/user/skills` | Authenticated user's skill progress |
-| GET/POST | `/user/careers` | Authenticated user's saved careers |
+The `backend/` FastAPI service and `supabase/functions/` edge functions are
+retained for reference but **nothing in the app calls them**. The frontend reads
+its own bundled data instead.
+
+Two things would need building out before the assessment feature could ship:
+`assessment_questions` was never seeded, so the `asmt_count` shown on each skill
+(5–20 questions) currently describes questions that do not exist anywhere in
+this repo. Delete `backend/` and `supabase/functions/` if you don't intend to
+revive them.
 
 ## Team
 

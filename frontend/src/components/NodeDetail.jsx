@@ -18,7 +18,7 @@ export default function NodeDetail({ node, panelOpen, addedCareers, nodeMap, pre
   const col = catColorMap[node.subject_category] || '#888'
   const catName = catNameMap[node.subject_category] || node.subject_category
   const tierLabel = TIER_LABEL[node.tier] || ''
-  const eduLabel = node.edu ? EDU_LABELS[node.edu] : null
+  const eduLabel = node.edu_level ? EDU_LABELS[node.edu_level] : null
 
   const pres = (prereqOf[node.id] || []).map(id => nodeMap[id]).filter(Boolean)
   const leads = (leadsTo[node.id] || []).map(id => nodeMap[id]).filter(Boolean)

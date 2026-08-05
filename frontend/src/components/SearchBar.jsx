@@ -1,5 +1,5 @@
 import React, { useState, useEffect, useRef } from 'react'
-import { searchNodes } from '../services/api'
+import { searchNodes } from '../services/platform'
 
 export default function SearchBar({ onNodeSelect, graphData }) {
   const [query, setQuery] = useState('')

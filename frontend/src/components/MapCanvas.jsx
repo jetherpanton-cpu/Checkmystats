@@ -1,5 +1,5 @@
 import React, { useRef, useEffect } from 'react'
-import { RINGS, CANVAS_CENTER, DS } from '../utils/layout'
+import { RINGS, CANVAS_CENTER, DS, OUTER_RADIUS } from '../utils/layout'
 import { TIER_LABEL, EDU_LABELS } from '../utils/constants'
 
 const { CX, CY } = CANVAS_CENTER
@@ -84,7 +84,7 @@ export default function MapCanvas({
     if (!li) {
       Object.entries(DS).forEach(([cat, sec]) => {
         if (!sec.s || sec.s > Math.PI) return
-        const r1 = 160 * scale * .5, r2 = 1590 * scale * 1.08
+        const r1 = 160 * scale * .5, r2 = OUTER_RADIUS * scale * 1.02
         ctx.save()
         ctx.globalAlpha = .02
         ctx.beginPath()
@@ -183,6 +183,17 @@ export default function MapCanvas({
         if (isS || onP) { ctx.strokeStyle = '#fff'; ctx.lineWidth = 1.5; ctx.stroke() }
         ctx.shadowBlur = 0
         ctx.beginPath(); ctx.arc(sx, sy, r * .25, 0, Math.PI * 2); ctx.fillStyle = 'rgba(255,255,255,.6)'; ctx.fill()
+      } else if (n.tier === 4) {
+        // Careers read as chips so they stay distinct from the credential diamonds.
+        ctx.shadowColor = col; ctx.shadowBlur = isS || onP ? 22 : 8
+        const w = r * 1.5, h = r * 1.05
+        ctx.beginPath()
+        if (ctx.roundRect) ctx.roundRect(sx - w, sy - h, w * 2, h * 2, r * .45)
+        else ctx.rect(sx - w, sy - h, w * 2, h * 2)
+        ctx.fillStyle = col; ctx.fill()
+        ctx.strokeStyle = li ? 'rgba(255,255,255,.65)' : 'rgba(255,255,255,.45)'
+        ctx.lineWidth = isS || onP ? 1.6 : 1.1; ctx.stroke()
+        ctx.shadowBlur = 0
       } else if (n.tier === 1) {
         ctx.shadowColor = col; ctx.shadowBlur = onP ? 14 : isH ? 8 : 0
         ctx.beginPath(); ctx.arc(sx, sy, r, 0, Math.PI * 2)
@@ -281,7 +292,7 @@ export default function MapCanvas({
     hovNodeRef.current = found
     if (found && tipRef.current) {
       const parts = [TIER_LABEL[found.tier], catNameMap[found.subject_category]]
-      if (found.edu) parts.push(EDU_LABELS[found.edu])
+      if (found.edu_level) parts.push(EDU_LABELS[found.edu_level])
       if (found.hrs) parts.push(found.hrs + 'h')
       if (found.degree_level) parts.push(found.degree_level.toUpperCase())
       parts.push((prereqOf[found.id] || []).length + ' prereqs')

@@ -1,0 +1,1870 @@
+[
+  {
+    "source": "adv_cad",
+    "target": "ie_facilities"
+  },
+  {
+    "source": "adv_cad",
+    "target": "me_manufacturing"
+  },
+  {
+    "source": "adv_cfd",
+    "target": "sp_aero_eng"
+  },
+  {
+    "source": "adv_cfd",
+    "target": "sp_chem_eng"
+  },
+  {
+    "source": "adv_cfd",
+    "target": "sp_env_eng"
+  },
+  {
+    "source": "adv_cfd",
+    "target": "sp_mech_eng"
+  },
+  {
+    "source": "adv_complex_anal",
+    "target": "ee_signals"
+  },
+  {
+    "source": "adv_cpp",
+    "target": "ee_microcontrollers"
+  },
+  {
+    "source": "adv_cpp",
+    "target": "sp_comp_eng"
+  },
+  {
+    "source": "adv_diff_eq",
+    "target": "adv_complex_anal"
+  },
+  {
+    "source": "adv_diff_eq",
+    "target": "adv_numerical"
+  },
+  {
+    "source": "adv_diff_eq",
+    "target": "adv_systems_model"
+  },
+  {
+    "source": "adv_diff_eq",
+    "target": "aero_flight_mech"
+  },
+  {
+    "source": "adv_diff_eq",
+    "target": "aero_orbital"
+  },
+  {
+    "source": "adv_diff_eq",
+    "target": "che_kinetics"
+  },
+  {
+    "source": "adv_diff_eq",
+    "target": "che_process_control"
+  },
+  {
+    "source": "adv_diff_eq",
+    "target": "che_transport"
+  },
+  {
+    "source": "adv_diff_eq",
+    "target": "ee_control"
+  },
+  {
+    "source": "adv_diff_eq",
+    "target": "ee_electromagnetics"
+  },
+  {
+    "source": "adv_diff_eq",
+    "target": "enve_hydrology"
+  },
+  {
+    "source": "adv_diff_eq",
+    "target": "me_heat_transfer"
+  },
+  {
+    "source": "adv_diff_eq",
+    "target": "me_vibrations"
+  },
+  {
+    "source": "adv_diff_eq",
+    "target": "nuke_transport"
+  },
+  {
+    "source": "adv_diff_eq",
+    "target": "rob_dynamics_ctrl"
+  },
+  {
+    "source": "adv_discrete",
+    "target": "ee_digital"
+  },
+  {
+    "source": "adv_discrete",
+    "target": "ie_operations"
+  },
+  {
+    "source": "adv_discrete",
+    "target": "rob_planning"
+  },
+  {
+    "source": "adv_fea",
+    "target": "sp_aero_eng"
+  },
+  {
+    "source": "adv_fea",
+    "target": "sp_bio_eng"
+  },
+  {
+    "source": "adv_fea",
+    "target": "sp_civil_eng"
+  },
+  {
+    "source": "adv_fea",
+    "target": "sp_materials_sci"
+  },
+  {
+    "source": "adv_fea",
+    "target": "sp_mech_eng"
+  },
+  {
+    "source": "adv_fea",
+    "target": "sp_structural_eng"
+  },
+  {
+    "source": "adv_linear_alg",
+    "target": "adv_diff_eq"
+  },
+  {
+    "source": "adv_linear_alg",
+    "target": "adv_fea"
+  },
+  {
+    "source": "adv_linear_alg",
+    "target": "adv_numerical"
+  },
+  {
+    "source": "adv_linear_alg",
+    "target": "adv_optimization"
+  },
+  {
+    "source": "adv_linear_alg",
+    "target": "adv_stats_eng"
+  },
+  {
+    "source": "adv_linear_alg",
+    "target": "adv_systems_model"
+  },
+  {
+    "source": "adv_linear_alg",
+    "target": "aero_structures"
+  },
+  {
+    "source": "adv_linear_alg",
+    "target": "bme_medical_imaging"
+  },
+  {
+    "source": "adv_linear_alg",
+    "target": "ce_structural"
+  },
+  {
+    "source": "adv_linear_alg",
+    "target": "ee_control"
+  },
+  {
+    "source": "adv_linear_alg",
+    "target": "ee_vlsi"
+  },
+  {
+    "source": "adv_linear_alg",
+    "target": "mat_electronic"
+  },
+  {
+    "source": "adv_linear_alg",
+    "target": "me_vibrations"
+  },
+  {
+    "source": "adv_linear_alg",
+    "target": "rob_kinematics"
+  },
+  {
+    "source": "adv_linear_alg",
+    "target": "rob_perception"
+  },
+  {
+    "source": "adv_multivariable",
+    "target": "adv_cfd"
+  },
+  {
+    "source": "adv_multivariable",
+    "target": "aero_aero"
+  },
+  {
+    "source": "adv_multivariable",
+    "target": "ee_electromagnetics"
+  },
+  {
+    "source": "adv_multivariable",
+    "target": "me_fluid"
+  },
+  {
+    "source": "adv_numerical",
+    "target": "adv_cfd"
+  },
+  {
+    "source": "adv_numerical",
+    "target": "adv_fea"
+  },
+  {
+    "source": "adv_numerical",
+    "target": "nuke_reactor"
+  },
+  {
+    "source": "adv_numerical",
+    "target": "nuke_transport"
+  },
+  {
+    "source": "adv_optimization",
+    "target": "ie_operations"
+  },
+  {
+    "source": "adv_optimization",
+    "target": "ie_supply_chain"
+  },
+  {
+    "source": "adv_optimization",
+    "target": "rob_planning"
+  },
+  {
+    "source": "adv_prog_eng",
+    "target": "adv_cpp"
+  },
+  {
+    "source": "adv_prog_eng",
+    "target": "adv_matlab"
+  },
+  {
+    "source": "adv_prog_eng",
+    "target": "rob_perception"
+  },
+  {
+    "source": "adv_prog_eng",
+    "target": "rob_ros"
+  },
+  {
+    "source": "adv_stats_eng",
+    "target": "bme_reg_affairs"
+  },
+  {
+    "source": "adv_stats_eng",
+    "target": "ce_construction_mgmt"
+  },
+  {
+    "source": "adv_stats_eng",
+    "target": "ce_geotech"
+  },
+  {
+    "source": "adv_stats_eng",
+    "target": "ce_hydraulics"
+  },
+  {
+    "source": "adv_stats_eng",
+    "target": "che_process_design"
+  },
+  {
+    "source": "adv_stats_eng",
+    "target": "enve_air"
+  },
+  {
+    "source": "adv_stats_eng",
+    "target": "enve_sustainability"
+  },
+  {
+    "source": "adv_stats_eng",
+    "target": "ie_operations"
+  },
+  {
+    "source": "adv_stats_eng",
+    "target": "ie_quality"
+  },
+  {
+    "source": "adv_stats_eng",
+    "target": "ie_supply_chain"
+  },
+  {
+    "source": "adv_stats_eng",
+    "target": "mat_mechanical"
+  },
+  {
+    "source": "adv_stats_eng",
+    "target": "me_machine_design"
+  },
+  {
+    "source": "adv_stats_eng",
+    "target": "nuke_safety"
+  },
+  {
+    "source": "adv_systems_model",
+    "target": "sp_aero_eng"
+  },
+  {
+    "source": "adv_systems_model",
+    "target": "sp_elec_eng"
+  },
+  {
+    "source": "adv_systems_model",
+    "target": "sp_mech_eng"
+  },
+  {
+    "source": "adv_systems_model",
+    "target": "sp_robotics_eng"
+  },
+  {
+    "source": "aero_aero",
+    "target": "aero_flight_mech"
+  },
+  {
+    "source": "aero_aero",
+    "target": "aero_propulsion"
+  },
+  {
+    "source": "aero_aero",
+    "target": "sp_aero_eng"
+  },
+  {
+    "source": "aero_avionics",
+    "target": "sp_aero_eng"
+  },
+  {
+    "source": "aero_flight_mech",
+    "target": "aero_avionics"
+  },
+  {
+    "source": "aero_flight_mech",
+    "target": "sp_aero_eng"
+  },
+  {
+    "source": "aero_orbital",
+    "target": "sp_aero_eng"
+  },
+  {
+    "source": "aero_propulsion",
+    "target": "sp_aero_eng"
+  },
+  {
+    "source": "aero_structures",
+    "target": "sp_aero_eng"
+  },
+  {
+    "source": "bme_bioinstrumentation",
+    "target": "sp_bio_eng"
+  },
+  {
+    "source": "bme_biomaterials",
+    "target": "bme_tissue_eng"
+  },
+  {
+    "source": "bme_biomaterials",
+    "target": "sp_bio_eng"
+  },
+  {
+    "source": "bme_biomechanics",
+    "target": "sp_bio_eng"
+  },
+  {
+    "source": "bme_medical_imaging",
+    "target": "sp_bio_eng"
+  },
+  {
+    "source": "bme_physiology",
+    "target": "bme_bioinstrumentation"
+  },
+  {
+    "source": "bme_physiology",
+    "target": "bme_biomechanics"
+  },
+  {
+    "source": "bme_physiology",
+    "target": "sp_bio_eng"
+  },
+  {
+    "source": "bme_reg_affairs",
+    "target": "sp_bio_eng"
+  },
+  {
+    "source": "ce_concrete",
+    "target": "sp_civil_eng"
+  },
+  {
+    "source": "ce_concrete",
+    "target": "sp_structural_eng"
+  },
+  {
+    "source": "ce_geotech",
+    "target": "sp_civil_eng"
+  },
+  {
+    "source": "ce_hydraulics",
+    "target": "sp_civil_eng"
+  },
+  {
+    "source": "ce_steel",
+    "target": "sp_structural_eng"
+  },
+  {
+    "source": "ce_structural",
+    "target": "ce_concrete"
+  },
+  {
+    "source": "ce_structural",
+    "target": "ce_steel"
+  },
+  {
+    "source": "ce_structural",
+    "target": "sp_civil_eng"
+  },
+  {
+    "source": "ce_structural",
+    "target": "sp_structural_eng"
+  },
+  {
+    "source": "ce_surveying",
+    "target": "ce_transport"
+  },
+  {
+    "source": "ce_transport",
+    "target": "sp_civil_eng"
+  },
+  {
+    "source": "che_kinetics",
+    "target": "che_process_design"
+  },
+  {
+    "source": "che_kinetics",
+    "target": "sp_chem_eng"
+  },
+  {
+    "source": "che_mass_energy",
+    "target": "che_separations"
+  },
+  {
+    "source": "che_mass_energy",
+    "target": "che_thermo"
+  },
+  {
+    "source": "che_mass_energy",
+    "target": "sp_chem_eng"
+  },
+  {
+    "source": "che_process_design",
+    "target": "che_process_control"
+  },
+  {
+    "source": "che_process_design",
+    "target": "sp_chem_eng"
+  },
+  {
+    "source": "che_process_design",
+    "target": "sp_petroleum_eng"
+  },
+  {
+    "source": "che_separations",
+    "target": "che_process_design"
+  },
+  {
+    "source": "che_separations",
+    "target": "sp_chem_eng"
+  },
+  {
+    "source": "che_thermo",
+    "target": "che_kinetics"
+  },
+  {
+    "source": "che_thermo",
+    "target": "che_polymer"
+  },
+  {
+    "source": "che_thermo",
+    "target": "che_separations"
+  },
+  {
+    "source": "che_thermo",
+    "target": "che_transport"
+  },
+  {
+    "source": "che_thermo",
+    "target": "sp_chem_eng"
+  },
+  {
+    "source": "che_thermo",
+    "target": "sp_petroleum_eng"
+  },
+  {
+    "source": "che_transport",
+    "target": "sp_chem_eng"
+  },
+  {
+    "source": "ee_circuits",
+    "target": "bme_bioinstrumentation"
+  },
+  {
+    "source": "ee_circuits",
+    "target": "ee_digital"
+  },
+  {
+    "source": "ee_circuits",
+    "target": "ee_electronics"
+  },
+  {
+    "source": "ee_circuits",
+    "target": "ee_power"
+  },
+  {
+    "source": "ee_circuits",
+    "target": "ee_signals"
+  },
+  {
+    "source": "ee_circuits",
+    "target": "sp_elec_eng"
+  },
+  {
+    "source": "ee_control",
+    "target": "adv_systems_model"
+  },
+  {
+    "source": "ee_control",
+    "target": "aero_avionics"
+  },
+  {
+    "source": "ee_control",
+    "target": "che_process_control"
+  },
+  {
+    "source": "ee_control",
+    "target": "rob_dynamics_ctrl"
+  },
+  {
+    "source": "ee_control",
+    "target": "sp_elec_eng"
+  },
+  {
+    "source": "ee_digital",
+    "target": "ee_microcontrollers"
+  },
+  {
+    "source": "ee_digital",
+    "target": "ee_vlsi"
+  },
+  {
+    "source": "ee_digital",
+    "target": "sp_comp_eng"
+  },
+  {
+    "source": "ee_electromagnetics",
+    "target": "ee_telecom"
+  },
+  {
+    "source": "ee_electromagnetics",
+    "target": "sp_elec_eng"
+  },
+  {
+    "source": "ee_electronics",
+    "target": "ee_microcontrollers"
+  },
+  {
+    "source": "ee_electronics",
+    "target": "rob_actuators"
+  },
+  {
+    "source": "ee_electronics",
+    "target": "sp_elec_eng"
+  },
+  {
+    "source": "ee_microcontrollers",
+    "target": "aero_avionics"
+  },
+  {
+    "source": "ee_microcontrollers",
+    "target": "rob_actuators"
+  },
+  {
+    "source": "ee_microcontrollers",
+    "target": "sp_comp_eng"
+  },
+  {
+    "source": "ee_power",
+    "target": "sp_elec_eng"
+  },
+  {
+    "source": "ee_signals",
+    "target": "bme_bioinstrumentation"
+  },
+  {
+    "source": "ee_signals",
+    "target": "bme_medical_imaging"
+  },
+  {
+    "source": "ee_signals",
+    "target": "ee_control"
+  },
+  {
+    "source": "ee_signals",
+    "target": "ee_telecom"
+  },
+  {
+    "source": "ee_signals",
+    "target": "rob_perception"
+  },
+  {
+    "source": "ee_signals",
+    "target": "sp_elec_eng"
+  },
+  {
+    "source": "ee_vlsi",
+    "target": "sp_comp_eng"
+  },
+  {
+    "source": "enve_air",
+    "target": "sp_env_eng"
+  },
+  {
+    "source": "enve_hydrology",
+    "target": "sp_env_eng"
+  },
+  {
+    "source": "enve_solid_waste",
+    "target": "sp_env_eng"
+  },
+  {
+    "source": "enve_sustainability",
+    "target": "sp_env_eng"
+  },
+  {
+    "source": "enve_water",
+    "target": "sp_env_eng"
+  },
+  {
+    "source": "f_addition",
+    "target": "f_multiplication"
+  },
+  {
+    "source": "f_algebra1",
+    "target": "adv_prog_eng"
+  },
+  {
+    "source": "f_algebra1",
+    "target": "f_algebra2"
+  },
+  {
+    "source": "f_algebra1",
+    "target": "f_chem_general"
+  },
+  {
+    "source": "f_algebra1",
+    "target": "f_geometry"
+  },
+  {
+    "source": "f_algebra1",
+    "target": "f_logic"
+  },
+  {
+    "source": "f_algebra1",
+    "target": "f_physics_mech"
+  },
+  {
+    "source": "f_algebra1",
+    "target": "f_stats_basic"
+  },
+  {
+    "source": "f_algebra2",
+    "target": "adv_discrete"
+  },
+  {
+    "source": "f_algebra2",
+    "target": "adv_linear_alg"
+  },
+  {
+    "source": "f_algebra2",
+    "target": "ee_circuits"
+  },
+  {
+    "source": "f_algebra2",
+    "target": "f_physics_em"
+  },
+  {
+    "source": "f_algebra2",
+    "target": "f_precalc"
+  },
+  {
+    "source": "f_algebra2",
+    "target": "f_stats_basic"
+  },
+  {
+    "source": "f_algebra2",
+    "target": "f_trig"
+  },
+  {
+    "source": "f_bio_basic",
+    "target": "bme_biomaterials"
+  },
+  {
+    "source": "f_bio_basic",
+    "target": "bme_physiology"
+  },
+  {
+    "source": "f_bio_basic",
+    "target": "bme_tissue_eng"
+  },
+  {
+    "source": "f_bio_basic",
+    "target": "ce_env_eng"
+  },
+  {
+    "source": "f_bio_basic",
+    "target": "enve_water"
+  },
+  {
+    "source": "f_bio_basic",
+    "target": "mat_biomaterials"
+  },
+  {
+    "source": "f_calculus1",
+    "target": "adv_linear_alg"
+  },
+  {
+    "source": "f_calculus1",
+    "target": "adv_multivariable"
+  },
+  {
+    "source": "f_calculus1",
+    "target": "adv_optimization"
+  },
+  {
+    "source": "f_calculus1",
+    "target": "ce_surveying"
+  },
+  {
+    "source": "f_calculus1",
+    "target": "che_mass_energy"
+  },
+  {
+    "source": "f_calculus1",
+    "target": "ee_circuits"
+  },
+  {
+    "source": "f_calculus1",
+    "target": "f_calculus2"
+  },
+  {
+    "source": "f_calculus1",
+    "target": "f_physics_em"
+  },
+  {
+    "source": "f_calculus1",
+    "target": "f_physics_mech"
+  },
+  {
+    "source": "f_calculus1",
+    "target": "mat_structure"
+  },
+  {
+    "source": "f_calculus1",
+    "target": "me_dynamics"
+  },
+  {
+    "source": "f_calculus1",
+    "target": "me_statics"
+  },
+  {
+    "source": "f_calculus1",
+    "target": "me_thermo"
+  },
+  {
+    "source": "f_calculus1",
+    "target": "rob_kinematics"
+  },
+  {
+    "source": "f_calculus2",
+    "target": "adv_complex_anal"
+  },
+  {
+    "source": "f_calculus2",
+    "target": "adv_diff_eq"
+  },
+  {
+    "source": "f_calculus2",
+    "target": "adv_multivariable"
+  },
+  {
+    "source": "f_calculus2",
+    "target": "aero_orbital"
+  },
+  {
+    "source": "f_calculus2",
+    "target": "ee_signals"
+  },
+  {
+    "source": "f_calculus2",
+    "target": "nuke_physics"
+  },
+  {
+    "source": "f_chem_general",
+    "target": "bme_biomaterials"
+  },
+  {
+    "source": "f_chem_general",
+    "target": "bme_physiology"
+  },
+  {
+    "source": "f_chem_general",
+    "target": "ce_env_eng"
+  },
+  {
+    "source": "f_chem_general",
+    "target": "ce_geotech"
+  },
+  {
+    "source": "f_chem_general",
+    "target": "che_kinetics"
+  },
+  {
+    "source": "f_chem_general",
+    "target": "che_mass_energy"
+  },
+  {
+    "source": "f_chem_general",
+    "target": "che_polymer"
+  },
+  {
+    "source": "f_chem_general",
+    "target": "che_thermo"
+  },
+  {
+    "source": "f_chem_general",
+    "target": "enve_air"
+  },
+  {
+    "source": "f_chem_general",
+    "target": "enve_solid_waste"
+  },
+  {
+    "source": "f_chem_general",
+    "target": "enve_water"
+  },
+  {
+    "source": "f_chem_general",
+    "target": "f_bio_basic"
+  },
+  {
+    "source": "f_chem_general",
+    "target": "mat_structure"
+  },
+  {
+    "source": "f_chem_general",
+    "target": "me_thermo"
+  },
+  {
+    "source": "f_chem_general",
+    "target": "nuke_physics"
+  },
+  {
+    "source": "f_comp_basics",
+    "target": "adv_prog_eng"
+  },
+  {
+    "source": "f_comp_basics",
+    "target": "f_spreadsheets"
+  },
+  {
+    "source": "f_counting",
+    "target": "f_addition"
+  },
+  {
+    "source": "f_counting",
+    "target": "f_subtraction"
+  },
+  {
+    "source": "f_division",
+    "target": "f_fractions"
+  },
+  {
+    "source": "f_fractions",
+    "target": "f_chem_general"
+  },
+  {
+    "source": "f_fractions",
+    "target": "f_negative"
+  },
+  {
+    "source": "f_fractions",
+    "target": "f_percentages"
+  },
+  {
+    "source": "f_fractions",
+    "target": "f_ratios"
+  },
+  {
+    "source": "f_geometry",
+    "target": "adv_cad"
+  },
+  {
+    "source": "f_geometry",
+    "target": "ce_surveying"
+  },
+  {
+    "source": "f_geometry",
+    "target": "f_trig"
+  },
+  {
+    "source": "f_logic",
+    "target": "adv_discrete"
+  },
+  {
+    "source": "f_logic",
+    "target": "ee_digital"
+  },
+  {
+    "source": "f_logic",
+    "target": "ie_systems_eng"
+  },
+  {
+    "source": "f_multiplication",
+    "target": "f_division"
+  },
+  {
+    "source": "f_negative",
+    "target": "f_algebra1"
+  },
+  {
+    "source": "f_percentages",
+    "target": "f_algebra1"
+  },
+  {
+    "source": "f_physics_em",
+    "target": "ee_circuits"
+  },
+  {
+    "source": "f_physics_em",
+    "target": "ee_electromagnetics"
+  },
+  {
+    "source": "f_physics_em",
+    "target": "ee_electronics"
+  },
+  {
+    "source": "f_physics_em",
+    "target": "ee_power"
+  },
+  {
+    "source": "f_physics_em",
+    "target": "f_physics_waves"
+  },
+  {
+    "source": "f_physics_mech",
+    "target": "aero_aero"
+  },
+  {
+    "source": "f_physics_mech",
+    "target": "aero_orbital"
+  },
+  {
+    "source": "f_physics_mech",
+    "target": "bme_physiology"
+  },
+  {
+    "source": "f_physics_mech",
+    "target": "ce_geotech"
+  },
+  {
+    "source": "f_physics_mech",
+    "target": "che_mass_energy"
+  },
+  {
+    "source": "f_physics_mech",
+    "target": "enve_air"
+  },
+  {
+    "source": "f_physics_mech",
+    "target": "f_physics_waves"
+  },
+  {
+    "source": "f_physics_mech",
+    "target": "f_sci_method"
+  },
+  {
+    "source": "f_physics_mech",
+    "target": "me_fluid"
+  },
+  {
+    "source": "f_physics_mech",
+    "target": "me_statics"
+  },
+  {
+    "source": "f_physics_mech",
+    "target": "me_thermo"
+  },
+  {
+    "source": "f_physics_waves",
+    "target": "bme_medical_imaging"
+  },
+  {
+    "source": "f_physics_waves",
+    "target": "mat_electronic"
+  },
+  {
+    "source": "f_physics_waves",
+    "target": "mat_structure"
+  },
+  {
+    "source": "f_physics_waves",
+    "target": "nuke_physics"
+  },
+  {
+    "source": "f_precalc",
+    "target": "f_calculus1"
+  },
+  {
+    "source": "f_ratios",
+    "target": "f_algebra1"
+  },
+  {
+    "source": "f_sci_method",
+    "target": "mat_characterization"
+  },
+  {
+    "source": "f_stats_basic",
+    "target": "adv_stats_eng"
+  },
+  {
+    "source": "f_stats_basic",
+    "target": "ce_transport"
+  },
+  {
+    "source": "f_stats_basic",
+    "target": "enve_hydrology"
+  },
+  {
+    "source": "f_stats_basic",
+    "target": "ie_ergonomics"
+  },
+  {
+    "source": "f_stats_basic",
+    "target": "ie_quality"
+  },
+  {
+    "source": "f_stats_basic",
+    "target": "ie_work_study"
+  },
+  {
+    "source": "f_subtraction",
+    "target": "f_multiplication"
+  },
+  {
+    "source": "f_tech_writing",
+    "target": "adv_cad"
+  },
+  {
+    "source": "f_tech_writing",
+    "target": "bme_reg_affairs"
+  },
+  {
+    "source": "f_tech_writing",
+    "target": "ce_construction_mgmt"
+  },
+  {
+    "source": "f_tech_writing",
+    "target": "enve_solid_waste"
+  },
+  {
+    "source": "f_tech_writing",
+    "target": "enve_sustainability"
+  },
+  {
+    "source": "f_tech_writing",
+    "target": "ie_ergonomics"
+  },
+  {
+    "source": "f_tech_writing",
+    "target": "ie_project_mgmt"
+  },
+  {
+    "source": "f_tech_writing",
+    "target": "ie_systems_eng"
+  },
+  {
+    "source": "f_tech_writing",
+    "target": "ie_work_study"
+  },
+  {
+    "source": "f_tech_writing",
+    "target": "nuke_safety"
+  },
+  {
+    "source": "f_trig",
+    "target": "f_precalc"
+  },
+  {
+    "source": "hub_bs_eng",
+    "target": "car_aero_eng"
+  },
+  {
+    "source": "hub_bs_eng",
+    "target": "car_automotive_eng"
+  },
+  {
+    "source": "hub_bs_eng",
+    "target": "car_avionics_eng"
+  },
+  {
+    "source": "hub_bs_eng",
+    "target": "car_bme_eng"
+  },
+  {
+    "source": "hub_bs_eng",
+    "target": "car_chem_eng"
+  },
+  {
+    "source": "hub_bs_eng",
+    "target": "car_civil_eng"
+  },
+  {
+    "source": "hub_bs_eng",
+    "target": "car_clinical_eng"
+  },
+  {
+    "source": "hub_bs_eng",
+    "target": "car_composites_eng"
+  },
+  {
+    "source": "hub_bs_eng",
+    "target": "car_controls_eng"
+  },
+  {
+    "source": "hub_bs_eng",
+    "target": "car_elec_eng"
+  },
+  {
+    "source": "hub_bs_eng",
+    "target": "car_embedded_eng"
+  },
+  {
+    "source": "hub_bs_eng",
+    "target": "car_env_eng"
+  },
+  {
+    "source": "hub_bs_eng",
+    "target": "car_flight_test"
+  },
+  {
+    "source": "hub_bs_eng",
+    "target": "car_geotechnical"
+  },
+  {
+    "source": "hub_bs_eng",
+    "target": "car_guidance_nav"
+  },
+  {
+    "source": "hub_bs_eng",
+    "target": "car_ic_designer"
+  },
+  {
+    "source": "hub_bs_eng",
+    "target": "car_industrial_eng"
+  },
+  {
+    "source": "hub_bs_eng",
+    "target": "car_materials_eng"
+  },
+  {
+    "source": "hub_bs_eng",
+    "target": "car_mech_eng"
+  },
+  {
+    "source": "hub_bs_eng",
+    "target": "car_mechatronics"
+  },
+  {
+    "source": "hub_bs_eng",
+    "target": "car_medical_device"
+  },
+  {
+    "source": "hub_bs_eng",
+    "target": "car_metallurgist"
+  },
+  {
+    "source": "hub_bs_eng",
+    "target": "car_mfg_eng"
+  },
+  {
+    "source": "hub_bs_eng",
+    "target": "car_nuclear_eng"
+  },
+  {
+    "source": "hub_bs_eng",
+    "target": "car_petroleum_eng"
+  },
+  {
+    "source": "hub_bs_eng",
+    "target": "car_pharma_mfg"
+  },
+  {
+    "source": "hub_bs_eng",
+    "target": "car_power_eng"
+  },
+  {
+    "source": "hub_bs_eng",
+    "target": "car_process_eng"
+  },
+  {
+    "source": "hub_bs_eng",
+    "target": "car_process_imp"
+  },
+  {
+    "source": "hub_bs_eng",
+    "target": "car_process_safety"
+  },
+  {
+    "source": "hub_bs_eng",
+    "target": "car_product_dev"
+  },
+  {
+    "source": "hub_bs_eng",
+    "target": "car_project_eng"
+  },
+  {
+    "source": "hub_bs_eng",
+    "target": "car_propulsion_eng"
+  },
+  {
+    "source": "hub_bs_eng",
+    "target": "car_quality_eng"
+  },
+  {
+    "source": "hub_bs_eng",
+    "target": "car_radiation_safety"
+  },
+  {
+    "source": "hub_bs_eng",
+    "target": "car_remediation"
+  },
+  {
+    "source": "hub_bs_eng",
+    "target": "car_rf_eng"
+  },
+  {
+    "source": "hub_bs_eng",
+    "target": "car_robotics_eng"
+  },
+  {
+    "source": "hub_bs_eng",
+    "target": "car_semiconductor"
+  },
+  {
+    "source": "hub_bs_eng",
+    "target": "car_spacecraft_eng"
+  },
+  {
+    "source": "hub_bs_eng",
+    "target": "car_struct_eng"
+  },
+  {
+    "source": "hub_bs_eng",
+    "target": "car_supply_chain_eng"
+  },
+  {
+    "source": "hub_bs_eng",
+    "target": "car_sustainability"
+  },
+  {
+    "source": "hub_bs_eng",
+    "target": "car_systems_eng"
+  },
+  {
+    "source": "hub_bs_eng",
+    "target": "car_tech_consultant"
+  },
+  {
+    "source": "hub_bs_eng",
+    "target": "car_thermal_eng"
+  },
+  {
+    "source": "hub_bs_eng",
+    "target": "car_transport_eng"
+  },
+  {
+    "source": "hub_bs_eng",
+    "target": "car_water_eng"
+  },
+  {
+    "source": "hub_bs_eng",
+    "target": "car_water_resources"
+  },
+  {
+    "source": "hub_bs_eng",
+    "target": "hub_pe_license"
+  },
+  {
+    "source": "hub_cert_eng",
+    "target": "car_quality_eng"
+  },
+  {
+    "source": "hub_ms_eng",
+    "target": "car_autonomy_eng"
+  },
+  {
+    "source": "hub_ms_eng",
+    "target": "car_fusion_eng"
+  },
+  {
+    "source": "hub_ms_eng",
+    "target": "car_guidance_nav"
+  },
+  {
+    "source": "hub_ms_eng",
+    "target": "car_ic_designer"
+  },
+  {
+    "source": "hub_ms_eng",
+    "target": "car_imaging_scientist"
+  },
+  {
+    "source": "hub_ms_eng",
+    "target": "car_research_eng"
+  },
+  {
+    "source": "hub_ms_eng",
+    "target": "car_semiconductor"
+  },
+  {
+    "source": "hub_ms_eng",
+    "target": "car_systems_eng"
+  },
+  {
+    "source": "hub_ms_eng",
+    "target": "car_tech_consultant"
+  },
+  {
+    "source": "hub_ms_eng",
+    "target": "car_tissue_eng"
+  },
+  {
+    "source": "hub_pe_license",
+    "target": "car_civil_eng"
+  },
+  {
+    "source": "hub_pe_license",
+    "target": "car_struct_eng"
+  },
+  {
+    "source": "hub_phd_eng",
+    "target": "car_autonomy_eng"
+  },
+  {
+    "source": "hub_phd_eng",
+    "target": "car_fusion_eng"
+  },
+  {
+    "source": "hub_phd_eng",
+    "target": "car_professor"
+  },
+  {
+    "source": "hub_phd_eng",
+    "target": "car_research_eng"
+  },
+  {
+    "source": "hub_phd_eng",
+    "target": "car_tissue_eng"
+  },
+  {
+    "source": "ie_ergonomics",
+    "target": "sp_industrial_eng"
+  },
+  {
+    "source": "ie_operations",
+    "target": "sp_industrial_eng"
+  },
+  {
+    "source": "ie_project_mgmt",
+    "target": "sp_industrial_eng"
+  },
+  {
+    "source": "ie_quality",
+    "target": "sp_industrial_eng"
+  },
+  {
+    "source": "ie_quality",
+    "target": "sp_mfg_eng"
+  },
+  {
+    "source": "ie_supply_chain",
+    "target": "sp_industrial_eng"
+  },
+  {
+    "source": "ie_systems_eng",
+    "target": "ie_project_mgmt"
+  },
+  {
+    "source": "ie_systems_eng",
+    "target": "sp_industrial_eng"
+  },
+  {
+    "source": "ie_work_study",
+    "target": "ie_facilities"
+  },
+  {
+    "source": "mat_characterization",
+    "target": "sp_materials_sci"
+  },
+  {
+    "source": "mat_electronic",
+    "target": "sp_materials_sci"
+  },
+  {
+    "source": "mat_mechanical",
+    "target": "mat_biomaterials"
+  },
+  {
+    "source": "mat_mechanical",
+    "target": "sp_materials_sci"
+  },
+  {
+    "source": "mat_processing",
+    "target": "sp_materials_sci"
+  },
+  {
+    "source": "mat_structure",
+    "target": "mat_biomaterials"
+  },
+  {
+    "source": "mat_structure",
+    "target": "mat_characterization"
+  },
+  {
+    "source": "mat_structure",
+    "target": "mat_electronic"
+  },
+  {
+    "source": "mat_structure",
+    "target": "mat_mechanical"
+  },
+  {
+    "source": "mat_structure",
+    "target": "mat_processing"
+  },
+  {
+    "source": "mat_structure",
+    "target": "sp_materials_sci"
+  },
+  {
+    "source": "me_dynamics",
+    "target": "aero_flight_mech"
+  },
+  {
+    "source": "me_dynamics",
+    "target": "me_mechanics_mats"
+  },
+  {
+    "source": "me_dynamics",
+    "target": "me_vibrations"
+  },
+  {
+    "source": "me_dynamics",
+    "target": "rob_actuators"
+  },
+  {
+    "source": "me_dynamics",
+    "target": "rob_kinematics"
+  },
+  {
+    "source": "me_dynamics",
+    "target": "sp_mech_eng"
+  },
+  {
+    "source": "me_fluid",
+    "target": "adv_cfd"
+  },
+  {
+    "source": "me_fluid",
+    "target": "aero_aero"
+  },
+  {
+    "source": "me_fluid",
+    "target": "aero_propulsion"
+  },
+  {
+    "source": "me_fluid",
+    "target": "ce_env_eng"
+  },
+  {
+    "source": "me_fluid",
+    "target": "ce_hydraulics"
+  },
+  {
+    "source": "me_fluid",
+    "target": "che_transport"
+  },
+  {
+    "source": "me_fluid",
+    "target": "enve_hydrology"
+  },
+  {
+    "source": "me_fluid",
+    "target": "enve_water"
+  },
+  {
+    "source": "me_fluid",
+    "target": "me_heat_transfer"
+  },
+  {
+    "source": "me_fluid",
+    "target": "nuke_thermal"
+  },
+  {
+    "source": "me_fluid",
+    "target": "sp_mech_eng"
+  },
+  {
+    "source": "me_fluid",
+    "target": "sp_petroleum_eng"
+  },
+  {
+    "source": "me_heat_transfer",
+    "target": "che_transport"
+  },
+  {
+    "source": "me_heat_transfer",
+    "target": "nuke_thermal"
+  },
+  {
+    "source": "me_heat_transfer",
+    "target": "sp_mech_eng"
+  },
+  {
+    "source": "me_machine_design",
+    "target": "sp_mech_eng"
+  },
+  {
+    "source": "me_machine_design",
+    "target": "sp_mfg_eng"
+  },
+  {
+    "source": "me_manufacturing",
+    "target": "mat_processing"
+  },
+  {
+    "source": "me_manufacturing",
+    "target": "sp_mfg_eng"
+  },
+  {
+    "source": "me_mechanics_mats",
+    "target": "adv_fea"
+  },
+  {
+    "source": "me_mechanics_mats",
+    "target": "aero_structures"
+  },
+  {
+    "source": "me_mechanics_mats",
+    "target": "bme_biomaterials"
+  },
+  {
+    "source": "me_mechanics_mats",
+    "target": "bme_biomechanics"
+  },
+  {
+    "source": "me_mechanics_mats",
+    "target": "ce_concrete"
+  },
+  {
+    "source": "me_mechanics_mats",
+    "target": "ce_steel"
+  },
+  {
+    "source": "me_mechanics_mats",
+    "target": "ce_structural"
+  },
+  {
+    "source": "me_mechanics_mats",
+    "target": "mat_mechanical"
+  },
+  {
+    "source": "me_mechanics_mats",
+    "target": "me_machine_design"
+  },
+  {
+    "source": "me_mechanics_mats",
+    "target": "me_manufacturing"
+  },
+  {
+    "source": "me_mechanics_mats",
+    "target": "sp_mech_eng"
+  },
+  {
+    "source": "me_statics",
+    "target": "bme_biomechanics"
+  },
+  {
+    "source": "me_statics",
+    "target": "ce_structural"
+  },
+  {
+    "source": "me_statics",
+    "target": "me_dynamics"
+  },
+  {
+    "source": "me_statics",
+    "target": "me_mechanics_mats"
+  },
+  {
+    "source": "me_statics",
+    "target": "sp_mech_eng"
+  },
+  {
+    "source": "me_thermo",
+    "target": "aero_propulsion"
+  },
+  {
+    "source": "me_thermo",
+    "target": "che_thermo"
+  },
+  {
+    "source": "me_thermo",
+    "target": "me_fluid"
+  },
+  {
+    "source": "me_thermo",
+    "target": "me_heat_transfer"
+  },
+  {
+    "source": "me_thermo",
+    "target": "sp_mech_eng"
+  },
+  {
+    "source": "me_vibrations",
+    "target": "aero_structures"
+  },
+  {
+    "source": "nuke_physics",
+    "target": "nuke_reactor"
+  },
+  {
+    "source": "nuke_physics",
+    "target": "nuke_transport"
+  },
+  {
+    "source": "nuke_physics",
+    "target": "sp_nuclear_eng"
+  },
+  {
+    "source": "nuke_reactor",
+    "target": "nuke_safety"
+  },
+  {
+    "source": "nuke_reactor",
+    "target": "nuke_thermal"
+  },
+  {
+    "source": "nuke_reactor",
+    "target": "sp_nuclear_eng"
+  },
+  {
+    "source": "nuke_safety",
+    "target": "sp_nuclear_eng"
+  },
+  {
+    "source": "nuke_thermal",
+    "target": "sp_nuclear_eng"
+  },
+  {
+    "source": "nuke_transport",
+    "target": "nuke_reactor"
+  },
+  {
+    "source": "nuke_transport",
+    "target": "sp_nuclear_eng"
+  },
+  {
+    "source": "rob_actuators",
+    "target": "sp_robotics_eng"
+  },
+  {
+    "source": "rob_dynamics_ctrl",
+    "target": "rob_ros"
+  },
+  {
+    "source": "rob_dynamics_ctrl",
+    "target": "sp_robotics_eng"
+  },
+  {
+    "source": "rob_kinematics",
+    "target": "rob_dynamics_ctrl"
+  },
+  {
+    "source": "rob_kinematics",
+    "target": "rob_planning"
+  },
+  {
+    "source": "rob_kinematics",
+    "target": "rob_ros"
+  },
+  {
+    "source": "rob_kinematics",
+    "target": "sp_robotics_eng"
+  },
+  {
+    "source": "rob_perception",
+    "target": "sp_robotics_eng"
+  },
+  {
+    "source": "rob_planning",
+    "target": "sp_robotics_eng"
+  },
+  {
+    "source": "rob_ros",
+    "target": "sp_robotics_eng"
+  },
+  {
+    "source": "sp_aero_eng",
+    "target": "hub_bs_eng"
+  },
+  {
+    "source": "sp_aero_eng",
+    "target": "hub_ms_eng"
+  },
+  {
+    "source": "sp_aero_eng",
+    "target": "hub_phd_eng"
+  },
+  {
+    "source": "sp_bio_eng",
+    "target": "hub_bs_eng"
+  },
+  {
+    "source": "sp_bio_eng",
+    "target": "hub_ms_eng"
+  },
+  {
+    "source": "sp_bio_eng",
+    "target": "hub_phd_eng"
+  },
+  {
+    "source": "sp_chem_eng",
+    "target": "hub_bs_eng"
+  },
+  {
+    "source": "sp_chem_eng",
+    "target": "hub_ms_eng"
+  },
+  {
+    "source": "sp_chem_eng",
+    "target": "hub_phd_eng"
+  },
+  {
+    "source": "sp_civil_eng",
+    "target": "hub_bs_eng"
+  },
+  {
+    "source": "sp_civil_eng",
+    "target": "hub_cert_eng"
+  },
+  {
+    "source": "sp_civil_eng",
+    "target": "hub_ms_eng"
+  },
+  {
+    "source": "sp_comp_eng",
+    "target": "hub_bs_eng"
+  },
+  {
+    "source": "sp_elec_eng",
+    "target": "hub_bs_eng"
+  },
+  {
+    "source": "sp_elec_eng",
+    "target": "hub_ms_eng"
+  },
+  {
+    "source": "sp_elec_eng",
+    "target": "hub_phd_eng"
+  },
+  {
+    "source": "sp_env_eng",
+    "target": "hub_bs_eng"
+  },
+  {
+    "source": "sp_industrial_eng",
+    "target": "hub_bs_eng"
+  },
+  {
+    "source": "sp_industrial_eng",
+    "target": "hub_cert_eng"
+  },
+  {
+    "source": "sp_materials_sci",
+    "target": "hub_bs_eng"
+  },
+  {
+    "source": "sp_materials_sci",
+    "target": "hub_ms_eng"
+  },
+  {
+    "source": "sp_materials_sci",
+    "target": "hub_phd_eng"
+  },
+  {
+    "source": "sp_mech_eng",
+    "target": "hub_bs_eng"
+  },
+  {
+    "source": "sp_mech_eng",
+    "target": "hub_ms_eng"
+  },
+  {
+    "source": "sp_mech_eng",
+    "target": "hub_phd_eng"
+  },
+  {
+    "source": "sp_mfg_eng",
+    "target": "hub_bs_eng"
+  },
+  {
+    "source": "sp_mfg_eng",
+    "target": "hub_cert_eng"
+  },
+  {
+    "source": "sp_nuclear_eng",
+    "target": "hub_bs_eng"
+  },
+  {
+    "source": "sp_nuclear_eng",
+    "target": "hub_ms_eng"
+  },
+  {
+    "source": "sp_nuclear_eng",
+    "target": "hub_phd_eng"
+  },
+  {
+    "source": "sp_petroleum_eng",
+    "target": "hub_bs_eng"
+  },
+  {
+    "source": "sp_robotics_eng",
+    "target": "hub_bs_eng"
+  },
+  {
+    "source": "sp_robotics_eng",
+    "target": "hub_ms_eng"
+  },
+  {
+    "source": "sp_robotics_eng",
+    "target": "hub_phd_eng"
+  },
+  {
+    "source": "sp_structural_eng",
+    "target": "hub_bs_eng"
+  },
+  {
+    "source": "sp_structural_eng",
+    "target": "hub_ms_eng"
+  }
+]

@@ -1,27 +1,35 @@
-import React, { createContext, useContext, useState, useEffect } from 'react'
-import { supabase } from '../services/supabase'
-
-const SUPABASE_CONFIGURED = !!supabase
+import React, { createContext, useContext, useState, useEffect, useCallback } from 'react'
+import { getProfile, saveProfile, clearProfile } from '../services/storage'
 
 export const AuthContext = createContext(null)
 
 export function AuthProvider({ children }) {
-  // undefined = still loading; null = no session; object = has session
-  const [session, setSession] = useState(SUPABASE_CONFIGURED ? undefined : null)
+  // undefined = still reading storage; null = no profile; object = signed in
+  const [profile, setProfile] = useState(undefined)
 
   useEffect(() => {
-    if (!supabase) return
-    supabase.auth.getSession().then(({ data }) => setSession(data.session))
-    const { data: { subscription } } = supabase.auth.onAuthStateChange((_event, sess) => {
-      setSession(sess)
-    })
-    return () => subscription.unsubscribe()
+    setProfile(getProfile())
   }, [])
 
-  const isAuthenticated = !!session
+  const signIn = useCallback(details => setProfile(saveProfile(details)), [])
+
+  const signOut = useCallback(() => {
+    clearProfile()
+    setProfile(null)
+  }, [])
 
   return (
-    <AuthContext.Provider value={{ session, loading: session === undefined, isAuthenticated }}>
+    <AuthContext.Provider
+      value={{
+        profile,
+        // Kept as `session` so existing consumers don't have to change.
+        session: profile,
+        loading: profile === undefined,
+        isAuthenticated: !!profile,
+        signIn,
+        signOut,
+      }}
+    >
       {children}
     </AuthContext.Provider>
   )

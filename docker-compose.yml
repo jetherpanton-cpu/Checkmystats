@@ -23,9 +23,3 @@ services:
       - "5173:5173"
     volumes:
       - ./frontend/src:/app/src
-    env_file:
-      - ./frontend/.env
-    environment:
-      - VITE_API_URL=http://localhost:8000
-    depends_on:
-      - backend
